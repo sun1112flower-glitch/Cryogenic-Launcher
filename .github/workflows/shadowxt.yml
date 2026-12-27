@@ -1,0 +1,81 @@
+name: ShadowXt
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Apply ShadowXt changes
+        run: |
+          pip install pillow==11.3.0
+          python3 - <<'PY'
+          import re, pathlib
+          from PIL import Image, ImageDraw
+          R = pathlib.Path('CryogenicLauncher'); res = R/'src/main/res'
+
+          def edit(path, old, new, done):
+              s = path.read_text(encoding='utf-8')
+              if done in s: return
+              assert old in s, f'{old!r} not found in {path}'
+              path.write_text(s.replace(old, new, 1), encoding='utf-8')
+
+          edit(R/'gradle.properties', 'launcher_app_name=Cryogenic Launcher', 'launcher_app_name=ShadowXt', 'launcher_app_name=ShadowXt')
+          edit(R/'build.gradle.kts', '"ar", "hi"', '"ar", "hi", "mn"', '"mn"')
+          edit(R/'src/main/java/com/russoviller/cryogenic/setting/enums/AppLanguage.kt', '    VIETNAMESE(', '    MONGOLIAN("mn", R.string.language_mongolian),\n    VIETNAMESE(', 'MONGOLIAN(')
+
+          def xml(path, items, extra=''):
+              path.parent.mkdir(parents=True, exist_ok=True)
+              body = ''.join(f'    <string name="{k}"{extra}>{v}</string>\n' for k, v in items)
+              path.write_text(f'<?xml version="1.0" encoding="utf-8"?>\n<resources>\n{body}</resources>\n', encoding='utf-8')
+
+          xml(res/'values/shadowxt.xml', [('language_mongolian', 'Монгол')], ' translatable="false"')
+
+          T = """generic_cancel=Цуцлах|generic_confirm=Батлах|generic_error=Алдаа|generic_warning=Анхааруулга|generic_back=Буцах
+          generic_refresh=Шинэчлэх|generic_delete=Устгах|generic_rename=Нэр солих|generic_copy=Хуулах|generic_setting=Тохиргоо
+          generic_download=Татах|generic_done=Болсон|generic_close=Хаах|generic_import=Оруулах|generic_search=Хайх
+          generic_loading=Ачаалж байна|generic_save=Хадгалах|generic_share=Хуваалцах|generic_edit=Засах|crash_exit=Гарах
+          welcome_screen_next=Дараах|welcome_screen_back=Буцах|splash_screen_agree=Суулгах|main_launch_game=Эхлүүлэх|download_install=Суулгах
+          files_back_to_parent=Буцах|settings_tab_game=Тоглоом|settings_tab_info_about=Тухай|settings_launcher_language=Хэл
+          cryo_nav_home=Нүүр|cryo_nav_versions=Хувилбар|cryo_nav_download=Татах|cryo_nav_settings=Тохиргоо|cryo_nav_files=Файл
+          cryo_nav_accounts=Бүртгэл|cryo_nav_back=Буцах|cryo_web_home=Нүүр|cryo_home_welcome=Тавтай морил|cryo_home_play=ТОГЛОХ
+          cryo_home_versions=Миний хувилбарууд|cryo_home_account=Бүртгэл|cryo_home_skins=Скин|cryo_install=Суулгах
+          cryo_home_tagline=Шинэ аялал эндээс эхэлнэ!|cryo_home_mc_version=Minecraft хувилбар|cryo_home_reload=Дахин ачаалах
+          cryo_account_title=Бүртгэл|cryo_versions_install=Суулгах|cryo_page_mods_title=Mod|cryo_page_saves_title=Дэлхий
+          cryo_page_previous=Өмнөх|cryo_page_next=Дараах|cryo_xmode_controls=Удирдлага"""
+          xml(res/'values-mn/strings.xml', [p.split('=', 1) for p in T.replace('\n', '|').split('|')])
+
+          S = 1728
+          def grad(a, b):
+              g = Image.linear_gradient('L').resize((S*2, S*2)).rotate(45).crop((S//2, S//2, S//2+S, S//2+S))
+              return Image.composite(Image.new('RGBA', (S, S), b), Image.new('RGBA', (S, S), a), g)
+          m = Image.new('L', (S, S), 0); d = ImageDraw.Draw(m)
+          lo, hi, w = 664, 1064, 112
+          for p, q in [((lo, lo), (hi, hi)), ((hi, lo), (lo, hi))]:
+              d.line([p, q], fill=255, width=w)
+              for x, y in (p, q): d.ellipse([x-w//2, y-w//2, x+w//2, y+w//2], fill=255)
+          fg = grad((112, 100, 214, 255), (214, 96, 164, 255)); fg.putalpha(m)
+          mono = Image.new('RGBA', (S, S), (255, 255, 255, 0)); mono.putalpha(m)
+          icons = res/'drawable-nodpi'; icons.mkdir(parents=True, exist_ok=True)
+          for name, img in [('backdrop', grad((253, 252, 254, 255), (214, 212, 224, 255))), ('foreground', fg), ('monochrome', mono)]:
+              img.resize((432, 432), Image.LANCZOS).save(icons/f'ic_launcher_{name}.png')
+          print('OK')
+          PY
+
+      - name: Commit and build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add CryogenicLauncher
+          git diff --cached --quiet || git commit -m "ShadowXt: name, Mongolian, icon"
+          git push
+          gh workflow run debug_apk.yml --ref main
