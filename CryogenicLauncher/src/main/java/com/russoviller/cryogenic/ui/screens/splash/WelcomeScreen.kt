@@ -299,8 +299,8 @@ private fun StepBrand(cut: State<Float>, stage: EntranceState) {
             val typed by remember(kicker) { derivedStateOf { kicker.take(((cut.value - OPEN - 0.55f) / 0.45f * kicker.length).toInt().coerceIn(0, kicker.length)) } }
             Box { BootText(kicker, 14.sp, Color.Transparent, spacing = 5.sp); BootText(typed, 14.sp, ice, spacing = 5.sp) }
             Box(Modifier.wipe(cut, OPEN + 0.10f, OPEN + 0.62f)) {
-                BootText("CRYOGENIC", 60.sp, aurora, Modifier.graphicsLayer { val g = 1f - smooth(cut.value, OPEN + 0.5f, OPEN + 0.95f); translationX = (1.6f + 14f * g * sin(cut.value * 83f)).dp.toPx(); translationY = 1.6.dp.toPx(); alpha = 0.55f }.padding(end = 14.dp), italic = true, spacing = 1.5.sp)
-                BootText("CRYOGENIC", 60.sp, Color.White, Modifier.graphicsLayer { compositingStrategy = CompositingStrategy.Offscreen }.drawWithContent {
+                BootText("SHADOWXT", 60.sp, aurora, Modifier.graphicsLayer { val g = 1f - smooth(cut.value, OPEN + 0.5f, OPEN + 0.95f); translationX = (1.6f + 14f * g * sin(cut.value * 83f)).dp.toPx(); translationY = 1.6.dp.toPx(); alpha = 0.55f }.padding(end = 14.dp), italic = true, spacing = 1.5.sp)
+                BootText("SHADOWXT", 60.sp, Color.White, Modifier.graphicsLayer { compositingStrategy = CompositingStrategy.Offscreen }.drawWithContent {
                     drawContent()
                     val u = ((stage.time * 0.30f) % 1f) * 2.4f - 0.4f; val x = u * size.width; val w = size.width * 0.12f
                     drawRect(Brush.linearGradient(listOf(Color.Transparent, Color.White, Color.Transparent), Offset(x - w, 0f), Offset(x + w, size.height * 0.7f)), blendMode = BlendMode.SrcAtop)
@@ -462,7 +462,7 @@ private fun TopBar(modifier: Modifier, cut: State<Float>, pager: PagerState, goT
     val show = androidx.compose.animation.core.animateFloatAsState(if (last) 0f else 1f, label = "skip")
     Row(Modifier.fillMaxWidth().then(modifier).padding(horizontal = 22.dp, vertical = 14.dp).graphicsLayer { val p = smooth(cut.value, END - 0.7f, END - 0.2f); alpha = p; translationY = -20.dp.toPx() * (1f - p) }, verticalAlignment = Alignment.CenterVertically) {
         Icon(painterResource(R.drawable.ic_cryo_snowflake), null, Modifier.size(13.dp), tint = ice); Spacer(Modifier.width(8.dp))
-        BootText("CRYOGENIC", 11.sp, Color.White, spacing = 2.5.sp); Spacer(Modifier.width(8.dp)); BootText(BuildConfig.VERSION_NAME, 11.sp, ice, strong = false, spacing = 1.sp)
+        BootText("SHADOWXT", 11.sp, Color.White, spacing = 2.5.sp); Spacer(Modifier.width(8.dp)); BootText(BuildConfig.VERSION_NAME, 11.sp, ice, strong = false, spacing = 1.sp)
         Spacer(Modifier.weight(1f))
         Row(Modifier.graphicsLayer { alpha = show.value }.clip(CircleShape).clickable(enabled = !last) { goTo(STEPS - 1) }.background(Color.White.copy(alpha = 0.08f)).padding(horizontal = 13.dp, vertical = 6.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(5.dp)) {
             BootText(stringResource(R.string.welcome_screen_skip_intro), 11.sp, Color.White); Icon(painterResource(R.drawable.ic_arrow_right_rounded), null, Modifier.size(14.dp), tint = ice)

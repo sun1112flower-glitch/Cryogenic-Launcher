@@ -389,7 +389,7 @@ private fun DockShell(intro: () -> Float) {
 private fun Brand() {
     Icon(painterResource(R.drawable.ic_cryo_snowflake), null, Modifier.size(12.dp), tint = CryoGlassColors.Ice)
     Text(
-        text = "CRYOGENIC",
+        text = "SHADOWXT",
         style = MaterialTheme.typography.labelSmall.copy(
             brush = Brush.verticalGradient(listOf(Color.White, CryoGlassColors.Ice)),
             fontStyle = FontStyle.Italic, fontSize = 10.5.sp, lineHeight = 12.sp, letterSpacing = 0.6.sp

@@ -261,8 +261,8 @@ private fun BrandPlate(version: String) {
         ) { CryoAnimatedLogo(modifier = Modifier.fillMaxSize()) }
         Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(3.dp)) {
             Box {
-                BootText("CRYOGENIC", 17.5.sp, lerp(soft, aurora, 0.5f), Modifier.graphicsLayer { translationX = 1.1.dp.toPx(); translationY = 1.1.dp.toPx(); alpha = 0.55f }, italic = true, fit = 11.sp)
-                BootText("CRYOGENIC", 17.5.sp, Color.White, italic = true, fit = 11.sp, brush = Brush.verticalGradient(listOf(Color.White, lerp(Color.White, ice, 0.45f), ice)))
+                BootText("SHADOWXT", 17.5.sp, lerp(soft, aurora, 0.5f), Modifier.graphicsLayer { translationX = 1.1.dp.toPx(); translationY = 1.1.dp.toPx(); alpha = 0.55f }, italic = true, fit = 11.sp)
+                BootText("SHADOWXT", 17.5.sp, Color.White, italic = true, fit = 11.sp, brush = Brush.verticalGradient(listOf(Color.White, lerp(Color.White, ice, 0.45f), ice)))
             }
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                 BootText("LAUNCHER", 7.5.sp, CryoGlassColors.Frost, Modifier.weight(1f, fill = false), spacing = 1.2.sp, fit = 5.sp)

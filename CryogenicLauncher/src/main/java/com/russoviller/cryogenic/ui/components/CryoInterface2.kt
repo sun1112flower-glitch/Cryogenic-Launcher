@@ -832,7 +832,7 @@ private fun StarTitle(time: androidx.compose.runtime.FloatState) {
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
         GlowText("LIQUID GLASS", MaterialTheme.typography.displayMedium.copy(fontWeight = FontWeight.Black, letterSpacing = 6.sp), Color.White)
-        GlowText("CRYOGENIC LAUNCHER", MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold, letterSpacing = 8.sp), CryoGlassColors.Ice)
+        GlowText("SHADOWXT", MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold, letterSpacing = 8.sp), CryoGlassColors.Ice)
     }
 }
 
