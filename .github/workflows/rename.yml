@@ -1,0 +1,21 @@
+name: Rename
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+jobs:
+  rename:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd CryogenicLauncher/src/main/java/com/russoviller/cryogenic/ui
+          sed -i -E 's/"CRYOGENIC( LAUNCHER)?"/"SHADOWXT"/g' components/CryoDock.kt components/CryoInterface2.kt components/CryoSidebar.kt screens/splash/WelcomeScreen.kt
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git commit -am "ShadowXt: in-app name"
+          git push
+          gh workflow run debug_apk.yml --ref main
