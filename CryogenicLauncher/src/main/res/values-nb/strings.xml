@@ -731,7 +731,7 @@
     <string name="versions_config_microphone_check_summary">Sjekk om systemets mikrofon er tilgjengelig og om launcheren har mikrofontillatelse. Da kan du bruke modder som Simple Voice Chat som trenger mikrofon.</string>
     <string name="versions_export">Eksporter modpakke</string>
     <string name="versions_export_type_mcbbs">MCBBS-modpakke</string>
-    <string name="versions_export_type_mcbbs_summary">Kan importeres i Cryogenic, HMCL og andre launchere</string>
+    <string name="versions_export_type_mcbbs_summary">Kan importeres i ShadowXt, HMCL og andre launchere</string>
     <string name="versions_export_type_modrinth">Modrinth-modpakke</string>
     <string name="versions_export_type_summary_common">Kan importeres i vanlige tredjepartslaunchere</string>
     <string name="versions_export_type_curseforge">CurseForge-modpakke</string>
@@ -1516,7 +1516,7 @@
     <string name="guide_tip_blank">Trykk på et tomt område for å gå videre</string>
     <string name="guide_tip_finish">Trykk på et tomt område for å avslutte veiledningen</string>
     <string name="about_cryogenic_author_text">Utviklet av RussoViller</string>
-    <string name="theme_color_cryogenic">Cryogenic</string>
+    <string name="theme_color_cryogenic">ShadowXt</string>
     <string name="cryo_nav_home">Hjem</string>
     <string name="cryo_nav_versions">Versjoner</string>
     <string name="cryo_nav_download">Last ned</string>
@@ -1574,24 +1574,24 @@
     <string name="cryo_gradient_custom_title">Egen fargeovergang</string>
     <string name="cryo_gradient_custom_summary">Velg opptil 5 farger for launcherens fargeoverganger. Trykk på en farge for å redigere den, ▼ åpner paletten.</string>
     <string name="cryo_gradient_presets">FERDIGE FARGEOVERGANGER</string>
-    <string name="cryo_discord_app_id_summary">Valgfritt. Som standard bruker launcheren den offisielle Discord-appen til Cryogenic Launcher. Lim bare inn en annen Application ID hvis du vil bruke din egen app.</string>
+    <string name="cryo_discord_app_id_summary">Valgfritt. Som standard bruker launcheren den offisielle Discord-appen til ShadowXt. Lim bare inn en annen Application ID hvis du vil bruke din egen app.</string>
     <string name="cryo_web_home">Hjem</string>
     <string name="cryo_web_downloads">Nedlastinger</string>
-    <string name="cryo_web_arrows">Cryogenic pilpakke</string>
-    <string name="cryo_web_wallpapers">CryogenicLauncher-forhåndsinnstillinger</string>
-    <string name="cryo_web_launchers">Cryogenic og annet</string>
+    <string name="cryo_web_arrows">ShadowXt pilpakke</string>
+    <string name="cryo_web_wallpapers">ShadowXtLauncher-forhåndsinnstillinger</string>
+    <string name="cryo_web_launchers">ShadowXt og annet</string>
     <string name="cryo_web_projects">Annet</string>
     <string name="cryo_web_discord">Discord</string>
     <string name="cryo_web_social">Sosiale medier</string>
     <string name="cryo_web_downloads_panel">NEDLASTINGER // KØ</string>
     <string name="cryo_web_download_failed">Mislyktes</string>
-    <string name="cryo_web_download_done">Ferdig · Download/Cryogenic</string>
+    <string name="cryo_web_download_done">Ferdig · Download/ShadowXt</string>
     <string name="cryo_wardrobe_freeze">Stopp</string>
     <string name="cryo_wardrobe_animate">Animer</string>
     <string name="cryo_credit_elyby">Pålogging med Ely.by-konto via den offisielle godkjenningsserveren (authlib-injector)</string>
     <string name="cryo_update_kicker">SYSTEM // OPPDATERINGER</string>
     <string name="cryo_update_title">Launcheroppdateringer</string>
-    <string name="cryo_update_summary">Launcheren sjekker Cryogenic Launchers utgivelser på GitHub og varsler deg når en ny versjon er tilgjengelig.</string>
+    <string name="cryo_update_summary">Launcheren sjekker ShadowXts utgivelser på GitHub og varsler deg når en ny versjon er tilgjengelig.</string>
     <string name="cryo_update_auto">Sjekk automatisk når launcheren åpnes</string>
     <string name="cryo_update_check">Se etter oppdateringer</string>
     <string name="cryo_update_releases">Se utgivelser på GitHub</string>
@@ -1731,7 +1731,7 @@
     <string name="cryo_shortcut_favorites">Favoritter</string>
     <string name="cryo_hero_wallpaper_title">Bakgrunn for startpanelet</string>
     <string name="cryo_hero_wallpaper_summary">Bilde, GIF eller video bare for dette panelet. Videoer er alltid dempet, og gjennomsiktigheten her er atskilt fra launcherbakgrunnens gjennomsiktighet.</string>
-    <string name="cryo_hero_wallpaper_state_default">Bruker Cryogenics standardbilde</string>
+    <string name="cryo_hero_wallpaper_state_default">Bruker ShadowXts standardbilde</string>
     <string name="cryo_hero_wallpaper_state_video">Gjeldende bakgrunn: video (dempet)</string>
     <string name="cryo_hero_wallpaper_restore">Bruk standard</string>
     <string name="cryo_hero_wallpaper_opacity">Bakgrunnens gjennomsiktighet</string>
@@ -1739,10 +1739,10 @@
     <string name="cryo_discord_summary">Viser på Discord-profilen din når du er i launcheren eller spiller, med versjon og laster. Bruker Discord-appen på denne telefonen, uten å be om pålogging eller passord.</string>
     <string name="cryo_discord_not_installed">Fant ikke Discord-appen på denne telefonen. Installer Discord for å vise aktiviteten din.</string>
     <string name="cryo_discord_app_id_title">Discord-applikasjonens ID (valgfritt)</string>
-    <string name="cryo_discord_in_launcher">I Cryogenic Launcher</string>
+    <string name="cryo_discord_in_launcher">I ShadowXt</string>
     <string name="cryo_discord_state_menu">Velger hva som skal spilles</string>
     <string name="cryo_discord_playing_details">Spiller Minecraft %1$s</string>
-    <string name="cryo_discord_playing_state">%1$s · %2$s · via Cryogenic Launcher</string>
+    <string name="cryo_discord_playing_state">%1$s · %2$s · via ShadowXt</string>
     <string name="cryo_discord_state_server">På server: %1$s</string>
     <string name="cryo_discord_state_singleplayer">Enspiller</string>
     <string name="cryo_discord_server_lan">LAN-server</string>
@@ -1809,7 +1809,7 @@
     <string name="cryo_tiktok_partners">Fellesskapspartneres TikToker:</string>
     <string name="cryo_tiktok_open">Åpne profil</string>
     <string name="cryo_mouse_get_setas">Last ned RussoVillers pekere</string>
-    <string name="cryo_web_downloading">Laster ned %1$s til Download/Cryogenic</string>
+    <string name="cryo_web_downloading">Laster ned %1$s til Download/ShadowXt</string>
     <string name="cryo_home_welcome">Velkommen tilbake</string>
     <string name="cryo_home_guest">Isreisende</string>
     <string name="cryo_home_play">SPILL</string>
@@ -1952,8 +1952,8 @@
     <string name="cryo_ysm_folder_items">%s elementer</string>
     <string name="cryo_mouse_studio_title">Den virtuelle musens stil</string>
     <string name="cryo_mouse_studio_summary">Endre hver type peker for den virtuelle musen med en trinnvis veiledning og animerte eksempler.</string>
-    <string name="cryo_nick_title">Cryogenic-ikon ved navnet</string>
-    <string name="cryo_nick_summary">Viser launcherens ikon ved siden av navnet til alle som spiller med Cryogenic: hvit = mobil, blå = PC</string>
+    <string name="cryo_nick_title">ShadowXt-ikon ved navnet</string>
+    <string name="cryo_nick_summary">Viser launcherens ikon ved siden av navnet til alle som spiller med ShadowXt: hvit = mobil, blå = PC</string>
     <string name="cryo_nick_own">Se mitt eget navn</string>
     <string name="cryo_nick_own_summary">Viser navnet ditt i tredje person. Begge gjelder fra neste gang spillet åpnes.</string>
     <string name="terracotta_device_pc">PC</string>
@@ -2126,7 +2126,7 @@
     <string name="cryo_presets_importing">Importerer forhåndsinnstilling…</string>
     <string name="cryo_presets_exported">Forhåndsinnstillingen er eksportert som .cryo-fil!</string>
     <string name="cryo_presets_imported">Forhåndsinnstillingen er importert! Trykk på Bruk forhåndsinnstilling for å ta den i bruk.</string>
-    <string name="cryo_presets_import_invalid">Denne filen er ikke en Cryogenic-forhåndsinnstilling (.cryo).</string>
+    <string name="cryo_presets_import_invalid">Denne filen er ikke en ShadowXt-forhåndsinnstilling (.cryo).</string>
     <string name="cryo_nav_donate">Doner</string>
     <string name="cryo_donate_title">Støtt Cryogenic</string>
     <string name="cryo_donate_summary">Donasjonen din hjelper Cryogenic Launcher å forbli gratis og bli bedre. Takk! ❤</string>
@@ -2620,7 +2620,7 @@
     <string name="cryo_gamepad_test_hint">Trykk på knappene og beveg spakene: alt Android mottar fra kontrolleren, vises her</string>
     <string name="cryo_gamepad_test_pressed">Trykket: %1$s</string>
     <string name="cryo_gamepad_test_last">Siste signal: %1$s</string>
-    <string name="cryo_is_permission">Dette er IS-versjonen av Cryogenic Launcher: spillfiler (versjoner, modder, verdener, ressurspakker) lagres i mappen CryogenicLauncher i internlagringen. Gi tilgang til alle filer slik at launcheren kan bruke den mappen. Uten det blir filene liggende i appens mappe (Android/data).</string>
+    <string name="cryo_is_permission">Dette er IS-versjonen av ShadowXt: spillfiler (versjoner, modder, verdener, ressurspakker) lagres i mappen ShadowXtLauncher i internlagringen. Gi tilgang til alle filer slik at launcheren kan bruke den mappen. Uten det blir filene liggende i appens mappe (Android/data).</string>
     <string name="cryo_chunks_tool_shapes">Former</string>
     <string name="cryo_chunks_shape_rect">Kvadrat</string>
     <string name="cryo_chunks_shape_circle">Sirkel</string>
@@ -2848,7 +2848,7 @@
     <string name="cryo_configs_import">Importer innstillinger (.cryoconf)</string>
     <string name="cryo_configs_imported">Innstillingene er importert! Trykk på Bruk innstillinger for å bruke dem.</string>
     <string name="cryo_configs_import_wrong">Bare .cryoconf-filer kan importeres her.</string>
-    <string name="cryo_configs_import_invalid">Denne filen inneholder ikke gyldige Cryogenic-innstillinger.</string>
+    <string name="cryo_configs_import_invalid">Denne filen inneholder ikke gyldige ShadowXt-innstillinger.</string>
     <string name="cryo_configs_saved">Innstillingene er lagret!</string>
     <string name="cryo_configs_delete_confirm">Slette innstillingene \"%1$s\"? Dette kan ikke angres.</string>
     <string name="cryo_configs_note">Lagrede innstillinger blir i launcheren. Eksporter dem for å ta dem med til en annen telefon eller ha en sikkerhetskopi.</string>
@@ -2954,7 +2954,7 @@
     <string name="cryo_hud_edit_in">Rediger (%1$s)</string>
     <string name="cryo_hud_import_denied">Import avvist</string>
     <string name="cryo_hud_import_mismatch">Denne HUD-en tilhører %1$s-systemet og fungerer ikke i %2$s-systemet.</string>
-    <string name="cryo_hud_import_not_pojav">Denne HUD-en er allerede i Cryogenic-format. Bruk den vanlige Importer-knappen.</string>
+    <string name="cryo_hud_import_not_pojav">Denne HUD-en er allerede i ShadowXt-format. Bruk den vanlige Importer-knappen.</string>
     <string name="cryo_hud_import_scheme">Importer %1$s-HUD</string>
     <string name="cryo_hud_list_fcl">FCL-HUD-er</string>
     <string name="cryo_hud_list_pojarush">PojaRush-HUD-er</string>
@@ -2967,7 +2967,7 @@
     <string name="cryo_hud_scheme_title">HUD-system</string>
     <string name="cryo_hud_template">Start med</string>
     <string name="cryo_hud_template_empty">Tom</string>
-    <string name="cryo_hud_template_starter">Cryogenic-start</string>
+    <string name="cryo_hud_template_starter">ShadowXt-start</string>
     <string name="hude_act_hide_hud">Skjul HUD</string>
     <string name="hude_act_keyboard">Tastatur</string>
     <string name="hude_act_menu">Meny</string>
@@ -3122,7 +3122,7 @@
     <string name="hude_move_bar">Flytt</string>
     <string name="hude_show_bar">Vis verktøylinje</string>
     <string name="cryo_hud_import_sub">Fil .json eller .zip (med bilder)</string>
-    <string name="cryo_hud_convert_sub">Konverteres automatisk til Cryogenic-format</string>
+    <string name="cryo_hud_convert_sub">Konverteres automatisk til ShadowXt-format</string>
     <string name="cryo_cf_key_title">CurseForge API-nøkkel</string>
     <string name="cryo_cf_key_summary">Med egen nøkkel lastes CurseForge-siden direkte fra CurseForge (raskt, oppdaterte nedlastingstall) og hver nedlasting teller for forfatteren. Uten nøkkel brukes et tregere speil.</string>
     <string name="cryo_cf_key_testing">Tester nøkkelen…</string>

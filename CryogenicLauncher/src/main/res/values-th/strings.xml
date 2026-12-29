@@ -730,7 +730,7 @@
     <string name="versions_config_microphone_check_summary">ตรวจสอบว่าไมโครโฟนของระบบใช้งานได้หรือไม่ หรือยืนยันว่าลันเชอร์ได้รับสิทธิ์ไมโครโฟนแล้ว การตรวจสอบนี้ช่วยให้คุณใช้ม็อดอย่าง Simple Voice Chat ที่ต้องใช้ไมโครโฟนได้</string>
     <string name="versions_export">ส่งออกม็อดแพ็ก</string>
     <string name="versions_export_type_mcbbs">ม็อดแพ็ก MCBBS</string>
-    <string name="versions_export_type_mcbbs_summary">นำเข้าได้ด้วย Cryogenic, HMCL และลันเชอร์อื่น</string>
+    <string name="versions_export_type_mcbbs_summary">นำเข้าได้ด้วย ShadowXt, HMCL และลันเชอร์อื่น</string>
     <string name="versions_export_type_modrinth">ม็อดแพ็ก Modrinth</string>
     <string name="versions_export_type_summary_common">นำเข้าได้ด้วยลันเชอร์ของบุคคลที่สามทั่วไป</string>
     <string name="versions_export_type_curseforge">ม็อดแพ็ก CurseForge</string>
@@ -1515,7 +1515,7 @@
     <string name="guide_tip_blank">แตะที่ว่างใดก็ได้เพื่อไปยังขั้นตอนถัดไป</string>
     <string name="guide_tip_finish">แตะที่ว่างใดก็ได้เพื่อจบคำแนะนำ</string>
     <string name="about_cryogenic_author_text">พัฒนาโดย RussoViller</string>
-    <string name="theme_color_cryogenic">Cryogenic</string>
+    <string name="theme_color_cryogenic">ShadowXt</string>
     <string name="cryo_nav_home">หน้าหลัก</string>
     <string name="cryo_nav_versions">เวอร์ชัน</string>
     <string name="cryo_nav_download">ดาวน์โหลด</string>
@@ -1573,24 +1573,24 @@
     <string name="cryo_gradient_custom_title">ไล่สีแบบกำหนดเอง</string>
     <string name="cryo_gradient_custom_summary">เลือกได้สูงสุด 5 สีสำหรับการไล่สีของลันเชอร์ แตะสีเพื่อแก้ไข ▼ เปิดจานสี</string>
     <string name="cryo_gradient_presets">ไล่สีสำเร็จรูป</string>
-    <string name="cryo_discord_app_id_summary">ไม่บังคับ โดยค่าเริ่มต้นลันเชอร์จะใช้แอป Discord ทางการของ Cryogenic Launcher วาง Application ID อื่นเฉพาะเมื่อคุณต้องการใช้แอปของคุณเอง</string>
+    <string name="cryo_discord_app_id_summary">ไม่บังคับ โดยค่าเริ่มต้นลันเชอร์จะใช้แอป Discord ทางการของ ShadowXt วาง Application ID อื่นเฉพาะเมื่อคุณต้องการใช้แอปของคุณเอง</string>
     <string name="cryo_web_home">หน้าหลัก</string>
     <string name="cryo_web_downloads">ดาวน์โหลด</string>
-    <string name="cryo_web_arrows">แพ็กลูกศร Cryogenic</string>
-    <string name="cryo_web_wallpapers">พรีเซ็ต CryogenicLauncher</string>
-    <string name="cryo_web_launchers">Cryogenic และอื่น ๆ</string>
+    <string name="cryo_web_arrows">แพ็กลูกศร ShadowXt</string>
+    <string name="cryo_web_wallpapers">พรีเซ็ต ShadowXtLauncher</string>
+    <string name="cryo_web_launchers">ShadowXt และอื่น ๆ</string>
     <string name="cryo_web_projects">อื่น ๆ</string>
     <string name="cryo_web_discord">Discord</string>
     <string name="cryo_web_social">โซเชียลมีเดีย</string>
     <string name="cryo_web_downloads_panel">ดาวน์โหลด // คิว</string>
     <string name="cryo_web_download_failed">ไม่สำเร็จ</string>
-    <string name="cryo_web_download_done">เสร็จสิ้น · Download/Cryogenic</string>
+    <string name="cryo_web_download_done">เสร็จสิ้น · Download/ShadowXt</string>
     <string name="cryo_wardrobe_freeze">หยุด</string>
     <string name="cryo_wardrobe_animate">เคลื่อนไหว</string>
     <string name="cryo_credit_elyby">เข้าสู่ระบบบัญชี Ely.by ผ่านเซิร์ฟเวอร์ยืนยันตัวตนทางการ (authlib-injector)</string>
     <string name="cryo_update_kicker">ระบบ // อัปเดต</string>
     <string name="cryo_update_title">อัปเดตลันเชอร์</string>
-    <string name="cryo_update_summary">ลันเชอร์จะตรวจสอบรุ่นเผยแพร่ของ Cryogenic Launcher บน GitHub และแจ้งเตือนเมื่อมีเวอร์ชันใหม่</string>
+    <string name="cryo_update_summary">ลันเชอร์จะตรวจสอบรุ่นเผยแพร่ของ ShadowXt บน GitHub และแจ้งเตือนเมื่อมีเวอร์ชันใหม่</string>
     <string name="cryo_update_auto">ตรวจสอบอัตโนมัติเมื่อเปิดลันเชอร์</string>
     <string name="cryo_update_check">ตรวจหาอัปเดต</string>
     <string name="cryo_update_releases">ดูรุ่นเผยแพร่บน GitHub</string>
@@ -1730,7 +1730,7 @@
     <string name="cryo_shortcut_favorites">รายการโปรด</string>
     <string name="cryo_hero_wallpaper_title">วอลเปเปอร์แผงหน้าหลัก</string>
     <string name="cryo_hero_wallpaper_summary">รูปภาพ GIF หรือวิดีโอสำหรับแผงนี้เท่านั้น วิดีโอจะปิดเสียงเสมอ และความทึบที่นี่แยกจากความทึบของพื้นหลังลันเชอร์</string>
-    <string name="cryo_hero_wallpaper_state_default">กำลังใช้ภาพเริ่มต้นของ Cryogenic</string>
+    <string name="cryo_hero_wallpaper_state_default">กำลังใช้ภาพเริ่มต้นของ ShadowXt</string>
     <string name="cryo_hero_wallpaper_state_video">วอลเปเปอร์ปัจจุบัน: วิดีโอ (ปิดเสียง)</string>
     <string name="cryo_hero_wallpaper_restore">ใช้ค่าเริ่มต้น</string>
     <string name="cryo_hero_wallpaper_opacity">ความทึบของวอลเปเปอร์</string>
@@ -1738,10 +1738,10 @@
     <string name="cryo_discord_summary">แสดงบนโปรไฟล์ Discord เมื่อคุณอยู่ในลันเชอร์หรือกำลังเล่น พร้อมเวอร์ชันและโหลดเดอร์ โดยใช้แอป Discord ที่ติดตั้งในโทรศัพท์เครื่องนี้ ไม่ต้องเข้าสู่ระบบหรือใส่รหัสผ่าน</string>
     <string name="cryo_discord_not_installed">ไม่พบแอป Discord ในโทรศัพท์เครื่องนี้ ติดตั้ง Discord เพื่อแสดงกิจกรรมของคุณ</string>
     <string name="cryo_discord_app_id_title">Application ID ของ Discord (ไม่บังคับ)</string>
-    <string name="cryo_discord_in_launcher">อยู่ใน Cryogenic Launcher</string>
+    <string name="cryo_discord_in_launcher">อยู่ใน ShadowXt</string>
     <string name="cryo_discord_state_menu">กำลังเลือกว่าจะเล่นอะไร</string>
     <string name="cryo_discord_playing_details">กำลังเล่น Minecraft %1$s</string>
-    <string name="cryo_discord_playing_state">%1$s · %2$s · ผ่าน Cryogenic Launcher</string>
+    <string name="cryo_discord_playing_state">%1$s · %2$s · ผ่าน ShadowXt</string>
     <string name="cryo_discord_state_server">ในเซิร์ฟเวอร์: %1$s</string>
     <string name="cryo_discord_state_singleplayer">ผู้เล่นคนเดียว</string>
     <string name="cryo_discord_server_lan">เซิร์ฟเวอร์ LAN</string>
@@ -1808,7 +1808,7 @@
     <string name="cryo_tiktok_partners">TikTok ของพาร์ตเนอร์ในชุมชน:</string>
     <string name="cryo_tiktok_open">เปิดโปรไฟล์</string>
     <string name="cryo_mouse_get_setas">ดาวน์โหลดเคอร์เซอร์ RussoViller</string>
-    <string name="cryo_web_downloading">กำลังดาวน์โหลด %1$s ไปยัง Download/Cryogenic</string>
+    <string name="cryo_web_downloading">กำลังดาวน์โหลด %1$s ไปยัง Download/ShadowXt</string>
     <string name="cryo_home_welcome">ยินดีต้อนรับกลับมา</string>
     <string name="cryo_home_guest">นักเดินทางแห่งน้ำแข็ง</string>
     <string name="cryo_home_play">เล่น</string>
@@ -1951,8 +1951,8 @@
     <string name="cryo_ysm_folder_items">%s รายการ</string>
     <string name="cryo_mouse_studio_title">รูปแบบเมาส์เสมือน</string>
     <string name="cryo_mouse_studio_summary">เปลี่ยนเคอร์เซอร์เมาส์เสมือนแต่ละประเภท พร้อมคำแนะนำทีละขั้นตอนและตัวอย่างแบบเคลื่อนไหว</string>
-    <string name="cryo_nick_title">ไอคอน Cryogenic ข้างชื่อ</string>
-    <string name="cryo_nick_summary">แสดงไอคอนของ Launcher ข้างชื่อของทุกคนที่เล่นด้วย Cryogenic: ขาว = มือถือ, น้ำเงิน = PC</string>
+    <string name="cryo_nick_title">ไอคอน ShadowXt ข้างชื่อ</string>
+    <string name="cryo_nick_summary">แสดงไอคอนของ Launcher ข้างชื่อของทุกคนที่เล่นด้วย ShadowXt: ขาว = มือถือ, น้ำเงิน = PC</string>
     <string name="cryo_nick_own">เห็นชื่อของฉันเอง</string>
     <string name="cryo_nick_own_summary">แสดงชื่อของคุณในมุมมองบุคคลที่สาม ทั้งสองตัวเลือกจะมีผลเมื่อเปิดเกมครั้งถัดไป</string>
     <string name="terracotta_device_pc">พีซี</string>
@@ -2125,7 +2125,7 @@
     <string name="cryo_presets_importing">กำลังนำเข้าพรีเซ็ต…</string>
     <string name="cryo_presets_exported">ส่งออกพรีเซ็ตเป็นไฟล์ .cryo แล้ว!</string>
     <string name="cryo_presets_imported">นำเข้าพรีเซ็ตแล้ว! แตะ ใช้พรีเซ็ต เพื่อใช้งาน</string>
-    <string name="cryo_presets_import_invalid">ไฟล์นี้ไม่ใช่พรีเซ็ตของ Cryogenic (.cryo)</string>
+    <string name="cryo_presets_import_invalid">ไฟล์นี้ไม่ใช่พรีเซ็ตของ ShadowXt (.cryo)</string>
     <string name="cryo_nav_donate">บริจาค</string>
     <string name="cryo_donate_title">สนับสนุน Cryogenic</string>
     <string name="cryo_donate_summary">การบริจาคของคุณช่วยให้ Cryogenic Launcher ฟรีและพัฒนาต่อไป ขอบคุณ! ❤</string>
@@ -2619,7 +2619,7 @@
     <string name="cryo_gamepad_test_hint">กดปุ่มและขยับอนาล็อก ทุกอย่างที่ Android ได้รับจากจอยจะแสดงที่นี่</string>
     <string name="cryo_gamepad_test_pressed">กดอยู่: %1$s</string>
     <string name="cryo_gamepad_test_last">สัญญาณล่าสุด: %1$s</string>
-    <string name="cryo_is_permission">นี่คือ Cryogenic Launcher รุ่น IS: ไฟล์เกม (เวอร์ชัน ม็อด โลก รีซอร์สแพ็ก) เก็บในโฟลเดอร์ CryogenicLauncher ของพื้นที่เก็บข้อมูลภายใน อนุญาตการเข้าถึงไฟล์ทั้งหมดเพื่อให้ลันเชอร์ใช้โฟลเดอร์นั้นได้ ถ้าไม่อนุญาต ไฟล์จะอยู่ในโฟลเดอร์ของแอป (Android/data)</string>
+    <string name="cryo_is_permission">นี่คือ ShadowXt รุ่น IS: ไฟล์เกม (เวอร์ชัน ม็อด โลก รีซอร์สแพ็ก) เก็บในโฟลเดอร์ ShadowXtLauncher ของพื้นที่เก็บข้อมูลภายใน อนุญาตการเข้าถึงไฟล์ทั้งหมดเพื่อให้ลันเชอร์ใช้โฟลเดอร์นั้นได้ ถ้าไม่อนุญาต ไฟล์จะอยู่ในโฟลเดอร์ของแอป (Android/data)</string>
     <string name="cryo_chunks_tool_shapes">รูปทรง</string>
     <string name="cryo_chunks_shape_rect">สี่เหลี่ยม</string>
     <string name="cryo_chunks_shape_circle">วงกลม</string>
@@ -2847,7 +2847,7 @@
     <string name="cryo_configs_import">นำเข้าการตั้งค่า (.cryoconf)</string>
     <string name="cryo_configs_imported">นำเข้าการตั้งค่าแล้ว! แตะใช้การตั้งค่าเพื่อใช้งาน</string>
     <string name="cryo_configs_import_wrong">นำเข้าได้เฉพาะไฟล์ .cryoconf ที่นี่</string>
-    <string name="cryo_configs_import_invalid">ไฟล์นี้ไม่ใช่การตั้งค่า Cryogenic ที่ถูกต้อง</string>
+    <string name="cryo_configs_import_invalid">ไฟล์นี้ไม่ใช่การตั้งค่า ShadowXt ที่ถูกต้อง</string>
     <string name="cryo_configs_saved">บันทึกการตั้งค่าแล้ว!</string>
     <string name="cryo_configs_delete_confirm">ลบการตั้งค่า \"%1$s\"? ไม่สามารถย้อนกลับได้</string>
     <string name="cryo_configs_note">การตั้งค่าที่บันทึกจะอยู่ในลันเชอร์ ส่งออกเพื่อนำไปใช้กับโทรศัพท์เครื่องอื่นหรือเก็บสำรองไว้</string>
@@ -2953,7 +2953,7 @@
     <string name="cryo_hud_edit_in">แก้ไข (%1$s)</string>
     <string name="cryo_hud_import_denied">ปฏิเสธการนำเข้า</string>
     <string name="cryo_hud_import_mismatch">HUD นี้เป็นของระบบ %1$s ใช้ในระบบ %2$s ไม่ได้</string>
-    <string name="cryo_hud_import_not_pojav">HUD นี้อยู่ในรูปแบบ Cryogenic แล้ว ให้ใช้ปุ่มนำเข้าปกติ</string>
+    <string name="cryo_hud_import_not_pojav">HUD นี้อยู่ในรูปแบบ ShadowXt แล้ว ให้ใช้ปุ่มนำเข้าปกติ</string>
     <string name="cryo_hud_import_scheme">นำเข้า HUD %1$s</string>
     <string name="cryo_hud_list_fcl">HUD ของ FCL</string>
     <string name="cryo_hud_list_pojarush">HUD ของ PojaRush</string>
@@ -2966,7 +2966,7 @@
     <string name="cryo_hud_scheme_title">ระบบ HUD</string>
     <string name="cryo_hud_template">เริ่มจาก</string>
     <string name="cryo_hud_template_empty">ว่างเปล่า</string>
-    <string name="cryo_hud_template_starter">เริ่มต้น Cryogenic</string>
+    <string name="cryo_hud_template_starter">เริ่มต้น ShadowXt</string>
     <string name="hude_act_hide_hud">ซ่อน HUD</string>
     <string name="hude_act_keyboard">แป้นพิมพ์</string>
     <string name="hude_act_menu">เมนู</string>
@@ -3121,7 +3121,7 @@
     <string name="hude_move_bar">ย้าย</string>
     <string name="hude_show_bar">แสดงแถบเครื่องมือ</string>
     <string name="cryo_hud_import_sub">ไฟล์ .json หรือ .zip (พร้อมรูปภาพ)</string>
-    <string name="cryo_hud_convert_sub">แปลงเป็นรูปแบบ Cryogenic โดยอัตโนมัติ</string>
+    <string name="cryo_hud_convert_sub">แปลงเป็นรูปแบบ ShadowXt โดยอัตโนมัติ</string>
     <string name="cryo_cf_key_title">คีย์ API ของ CurseForge</string>
     <string name="cryo_cf_key_summary">เมื่อใช้คีย์ของคุณเอง หน้า CurseForge จะโหลดจาก CurseForge โดยตรง (เร็ว ยอดดาวน์โหลดล่าสุด) และทุกการดาวน์โหลดจะนับให้ผู้สร้าง หากไม่มีคีย์จะใช้มิเรอร์ที่ช้ากว่า</string>
     <string name="cryo_cf_key_testing">กำลังทดสอบคีย์…</string>

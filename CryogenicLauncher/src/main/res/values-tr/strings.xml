@@ -730,7 +730,7 @@
     <string name="versions_config_microphone_check_summary">Sistem mikrofonunun kullanılabilir olup olmadığını kontrol edin veya başlatıcıya mikrofon izni verildiğinden emin olun. Bu kontrol, Simple Voice Chat gibi mikrofon gerektiren modları kullanabilmenizi sağlar.</string>
     <string name="versions_export">Mod Paketini Dışarıya Aktar</string>
     <string name="versions_export_type_mcbbs">MCBBS Mod Paketi</string>
-    <string name="versions_export_type_mcbbs_summary">Cryogenic, HMCL ve diğer başlatıcılar tarafından içe aktarılabilir</string>
+    <string name="versions_export_type_mcbbs_summary">ShadowXt, HMCL ve diğer başlatıcılar tarafından içe aktarılabilir</string>
     <string name="versions_export_type_modrinth">Modrinth Mod Paketi</string>
     <string name="versions_export_type_summary_common">Yaygın üçüncü taraf başlatıcılar tarafından içe aktarılabilir</string>
     <string name="versions_export_type_curseforge">CurseForge Mod Paketi</string>
@@ -1515,7 +1515,7 @@
     <string name="guide_tip_blank">Sonraki adıma geçmek için boş bir yere dokunun</string>
     <string name="guide_tip_finish">Rehberi tamamlamak için boş bir yere dokunun</string>
     <string name="about_cryogenic_author_text">RussoViller tarafından geliştirildi</string>
-    <string name="theme_color_cryogenic">Cryogenic</string>
+    <string name="theme_color_cryogenic">ShadowXt</string>
     <string name="cryo_nav_home">Ana sayfa</string>
     <string name="cryo_nav_versions">Sürümler</string>
     <string name="cryo_nav_download">İndir</string>
@@ -1573,24 +1573,24 @@
     <string name="cryo_gradient_custom_title">Özel gradyan</string>
     <string name="cryo_gradient_custom_summary">Başlatıcının gradyanları için en fazla 5 renk seç. Düzenlemek için bir renge dokun; ▼ paleti açar.</string>
     <string name="cryo_gradient_presets">HAZIR GRADYANLAR</string>
-    <string name="cryo_discord_app_id_summary">İsteğe bağlı. Varsayılan olarak Başlatıcı, Cryogenic Launcher\'ın resmi Discord uygulamasını kullanır. Yalnızca kendi uygulamanızı kullanmak istiyorsanız başka bir Application ID yapıştırın.</string>
+    <string name="cryo_discord_app_id_summary">İsteğe bağlı. Varsayılan olarak Başlatıcı, ShadowXt\'ın resmi Discord uygulamasını kullanır. Yalnızca kendi uygulamanızı kullanmak istiyorsanız başka bir Application ID yapıştırın.</string>
     <string name="cryo_web_home">Ana sayfa</string>
     <string name="cryo_web_downloads">İndirmeler</string>
-    <string name="cryo_web_arrows">Cryogenic Ok Paketi</string>
-    <string name="cryo_web_wallpapers">CryogenicLauncher Ön Ayarları</string>
-    <string name="cryo_web_launchers">Cryogenic ve diğerleri</string>
+    <string name="cryo_web_arrows">ShadowXt Ok Paketi</string>
+    <string name="cryo_web_wallpapers">ShadowXtLauncher Ön Ayarları</string>
+    <string name="cryo_web_launchers">ShadowXt ve diğerleri</string>
     <string name="cryo_web_projects">Diğerleri</string>
     <string name="cryo_web_discord">Discord</string>
     <string name="cryo_web_social">Sosyal medya</string>
     <string name="cryo_web_downloads_panel">İNDİRMELER // KUYRUK</string>
     <string name="cryo_web_download_failed">Başarısız</string>
-    <string name="cryo_web_download_done">Tamamlandı · Download/Cryogenic</string>
+    <string name="cryo_web_download_done">Tamamlandı · Download/ShadowXt</string>
     <string name="cryo_wardrobe_freeze">Durdur</string>
     <string name="cryo_wardrobe_animate">Canlandır</string>
     <string name="cryo_credit_elyby">Resmi kimlik doğrulama sunucusu (authlib-injector) üzerinden Ely.by hesabı girişi</string>
     <string name="cryo_update_kicker">SİSTEM // GÜNCELLEMELER</string>
     <string name="cryo_update_title">Başlatıcı güncellemeleri</string>
-    <string name="cryo_update_summary">Başlatıcı, Cryogenic Launcher\'ın GitHub sürümlerini kontrol eder ve yeni bir sürüm çıktığında sizi bilgilendirir.</string>
+    <string name="cryo_update_summary">Başlatıcı, ShadowXt\'ın GitHub sürümlerini kontrol eder ve yeni bir sürüm çıktığında sizi bilgilendirir.</string>
     <string name="cryo_update_auto">Başlatıcı açıldığında otomatik kontrol et</string>
     <string name="cryo_update_check">Güncellemeleri kontrol et</string>
     <string name="cryo_update_releases">GitHub\'da sürümleri gör</string>
@@ -1730,7 +1730,7 @@
     <string name="cryo_shortcut_favorites">Favoriler</string>
     <string name="cryo_hero_wallpaper_title">Ana panel duvar kağıdı</string>
     <string name="cryo_hero_wallpaper_summary">Yalnızca bu panel için resim, GIF veya video. Videolar her zaman sessizdir ve buradaki opaklık Başlatıcı arka plan opaklığından ayrıdır.</string>
-    <string name="cryo_hero_wallpaper_state_default">Varsayılan Cryogenic resmi kullanılıyor</string>
+    <string name="cryo_hero_wallpaper_state_default">Varsayılan ShadowXt resmi kullanılıyor</string>
     <string name="cryo_hero_wallpaper_state_video">Mevcut duvar kağıdı: video (sessiz)</string>
     <string name="cryo_hero_wallpaper_restore">Varsayılanı kullan</string>
     <string name="cryo_hero_wallpaper_opacity">Duvar kağıdı opaklığı</string>
@@ -1738,10 +1738,10 @@
     <string name="cryo_discord_summary">Başlatıcıdayken veya oynarken Discord profilinizde sürüm ve yükleyiciyle birlikte gösterir. Bu telefonda yüklü Discord uygulamasını kullanır; giriş veya şifre istemez.</string>
     <string name="cryo_discord_not_installed">Bu telefonda Discord uygulaması bulunamadı. Etkinliğinizi göstermek için Discord\'u yükleyin.</string>
     <string name="cryo_discord_app_id_title">Discord uygulama kimliği (isteğe bağlı)</string>
-    <string name="cryo_discord_in_launcher">Cryogenic Launcher\'da</string>
+    <string name="cryo_discord_in_launcher">ShadowXt\'da</string>
     <string name="cryo_discord_state_menu">Ne oynayacağını seçiyor</string>
     <string name="cryo_discord_playing_details">Minecraft %1$s oynuyor</string>
-    <string name="cryo_discord_playing_state">%1$s · %2$s · Cryogenic Launcher ile</string>
+    <string name="cryo_discord_playing_state">%1$s · %2$s · ShadowXt ile</string>
     <string name="cryo_discord_state_server">Sunucuda: %1$s</string>
     <string name="cryo_discord_state_singleplayer">Tek oyunculu</string>
     <string name="cryo_discord_server_lan">LAN sunucusu</string>
@@ -1808,7 +1808,7 @@
     <string name="cryo_tiktok_partners">Topluluk ortaklarının TikTok hesapları:</string>
     <string name="cryo_tiktok_open">Profili aç</string>
     <string name="cryo_mouse_get_setas">RussoViller imleçlerini indir</string>
-    <string name="cryo_web_downloading">%1$s, Download/Cryogenic klasörüne indiriliyor</string>
+    <string name="cryo_web_downloading">%1$s, Download/ShadowXt klasörüne indiriliyor</string>
     <string name="cryo_home_welcome">Tekrar hoş geldin</string>
     <string name="cryo_home_guest">Buz gezgini</string>
     <string name="cryo_home_play">OYNA</string>
@@ -1951,8 +1951,8 @@
     <string name="cryo_ysm_folder_items">%s öğe</string>
     <string name="cryo_mouse_studio_title">Sanal fare stili</string>
     <string name="cryo_mouse_studio_summary">Adım adım rehber ve hareketli örneklerle sanal fare imlecinin her türünü değiştirin.</string>
-    <string name="cryo_nick_title">Takma adda Cryogenic simgesi</string>
-    <string name="cryo_nick_summary">Cryogenic ile oynayan herkesin takma adının yanında başlatıcının simgesini gösterir: beyaz = telefon, mavi = PC</string>
+    <string name="cryo_nick_title">Takma adda ShadowXt simgesi</string>
+    <string name="cryo_nick_summary">ShadowXt ile oynayan herkesin takma adının yanında başlatıcının simgesini gösterir: beyaz = telefon, mavi = PC</string>
     <string name="cryo_nick_own">Kendi adımı gör</string>
     <string name="cryo_nick_own_summary">Üçüncü şahıs görünümünde adını gösterir. İkisi de oyunun bir sonraki açılışında geçerli olur.</string>
     <string name="terracotta_device_pc">PC</string>
@@ -2125,7 +2125,7 @@
     <string name="cryo_presets_importing">Hazır ayar içe aktarılıyor…</string>
     <string name="cryo_presets_exported">Hazır ayar .cryo dosyası olarak dışa aktarıldı!</string>
     <string name="cryo_presets_imported">Hazır ayar içe aktarıldı! Kullanmak için Hazır ayarı uygula\'ya dokun.</string>
-    <string name="cryo_presets_import_invalid">Bu dosya bir Cryogenic hazır ayarı (.cryo) değil.</string>
+    <string name="cryo_presets_import_invalid">Bu dosya bir ShadowXt hazır ayarı (.cryo) değil.</string>
     <string name="cryo_nav_donate">Bağış</string>
     <string name="cryo_donate_title">Cryogenic\'i destekle</string>
     <string name="cryo_donate_summary">Bağışın Cryogenic Launcher\'ın ücretsiz kalmasına ve gelişmesine yardım eder. Teşekkürler! ❤</string>
@@ -2619,7 +2619,7 @@
     <string name="cryo_gamepad_test_hint">Düğmelere bas ve analogları oynat: Android\'in kontrolcüden aldığı her şey burada görünür</string>
     <string name="cryo_gamepad_test_pressed">Basılı: %1$s</string>
     <string name="cryo_gamepad_test_last">Son sinyal: %1$s</string>
-    <string name="cryo_is_permission">Bu, Cryogenic Launcher\'ın IS sürümüdür: oyun dosyaları (sürümler, modlar, dünyalar, kaynak paketleri) dahili depolamadaki CryogenicLauncher klasöründe tutulur. Başlatıcının bu klasörü kullanabilmesi için tüm dosyalara erişime izin ver. İzin yoksa dosyalar uygulama klasöründe (Android/data) kalır.</string>
+    <string name="cryo_is_permission">Bu, ShadowXt\'ın IS sürümüdür: oyun dosyaları (sürümler, modlar, dünyalar, kaynak paketleri) dahili depolamadaki ShadowXtLauncher klasöründe tutulur. Başlatıcının bu klasörü kullanabilmesi için tüm dosyalara erişime izin ver. İzin yoksa dosyalar uygulama klasöründe (Android/data) kalır.</string>
     <string name="cryo_chunks_tool_shapes">Şekiller</string>
     <string name="cryo_chunks_shape_rect">Kare</string>
     <string name="cryo_chunks_shape_circle">Daire</string>
@@ -2847,7 +2847,7 @@
     <string name="cryo_configs_import">Ayarları içe aktar (.cryoconf)</string>
     <string name="cryo_configs_imported">Ayarlar içe aktarıldı! Kullanmak için Ayarları uygula\'ya dokun.</string>
     <string name="cryo_configs_import_wrong">Buraya yalnızca .cryoconf dosyaları aktarılabilir.</string>
-    <string name="cryo_configs_import_invalid">Bu dosya geçerli bir Cryogenic ayarı değil.</string>
+    <string name="cryo_configs_import_invalid">Bu dosya geçerli bir ShadowXt ayarı değil.</string>
     <string name="cryo_configs_saved">Ayarlar kaydedildi!</string>
     <string name="cryo_configs_delete_confirm">\"%1$s\" ayarları silinsin mi? Bu geri alınamaz.</string>
     <string name="cryo_configs_note">Kayıtlı ayarlar başlatıcıda kalır. Başka bir telefona taşımak veya yedek tutmak için dışa aktar.</string>
@@ -2953,7 +2953,7 @@
     <string name="cryo_hud_edit_in">Düzenle (%1$s)</string>
     <string name="cryo_hud_import_denied">İçe aktarma reddedildi</string>
     <string name="cryo_hud_import_mismatch">Bu HUD %1$s sistemine ait, %2$s sisteminde çalışmaz.</string>
-    <string name="cryo_hud_import_not_pojav">Bu HUD zaten Cryogenic biçiminde. Normal İçe Aktar düğmesini kullanın.</string>
+    <string name="cryo_hud_import_not_pojav">Bu HUD zaten ShadowXt biçiminde. Normal İçe Aktar düğmesini kullanın.</string>
     <string name="cryo_hud_import_scheme">%1$s HUD\'u içe aktar</string>
     <string name="cryo_hud_list_fcl">FCL HUD\'ları</string>
     <string name="cryo_hud_list_pojarush">PojaRush HUD\'ları</string>
@@ -2966,7 +2966,7 @@
     <string name="cryo_hud_scheme_title">HUD sistemi</string>
     <string name="cryo_hud_template">Başlangıç</string>
     <string name="cryo_hud_template_empty">Boş</string>
-    <string name="cryo_hud_template_starter">Cryogenic başlangıç</string>
+    <string name="cryo_hud_template_starter">ShadowXt başlangıç</string>
     <string name="hude_act_hide_hud">HUD\'u gizle</string>
     <string name="hude_act_keyboard">Klavye</string>
     <string name="hude_act_menu">Menü</string>
@@ -3121,7 +3121,7 @@
     <string name="hude_move_bar">Taşı</string>
     <string name="hude_show_bar">Araç çubuğunu göster</string>
     <string name="cryo_hud_import_sub">Dosya .json veya .zip (görsellerle)</string>
-    <string name="cryo_hud_convert_sub">Otomatik olarak Cryogenic biçimine dönüştürülür</string>
+    <string name="cryo_hud_convert_sub">Otomatik olarak ShadowXt biçimine dönüştürülür</string>
     <string name="cryo_cf_key_title">CurseForge API anahtarı</string>
     <string name="cryo_cf_key_summary">Kendi anahtarınızla CurseForge sayfası doğrudan CurseForge\'dan yüklenir (hızlı, güncel indirme sayıları) ve her indirme yazara sayılır. Anahtar yoksa daha yavaş bir ayna kullanılır.</string>
     <string name="cryo_cf_key_testing">Anahtar test ediliyor…</string>

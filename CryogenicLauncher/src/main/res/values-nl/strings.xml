@@ -731,7 +731,7 @@
     <string name="versions_config_microphone_check_summary">Controleer of de systeemmicrofoon beschikbaar is en of de launcher microfoontoestemming heeft. Zo kun je mods als Simple Voice Chat gebruiken die een microfoon nodig hebben.</string>
     <string name="versions_export">Modpack exporteren</string>
     <string name="versions_export_type_mcbbs">MCBBS-modpack</string>
-    <string name="versions_export_type_mcbbs_summary">Te importeren in Cryogenic, HMCL en andere launchers</string>
+    <string name="versions_export_type_mcbbs_summary">Te importeren in ShadowXt, HMCL en andere launchers</string>
     <string name="versions_export_type_modrinth">Modrinth-modpack</string>
     <string name="versions_export_type_summary_common">Te importeren in gangbare launchers van derden</string>
     <string name="versions_export_type_curseforge">CurseForge-modpack</string>
@@ -1516,7 +1516,7 @@
     <string name="guide_tip_blank">Tik op een lege plek om verder te gaan</string>
     <string name="guide_tip_finish">Tik op een lege plek om de rondleiding te beëindigen</string>
     <string name="about_cryogenic_author_text">Ontwikkeld door RussoViller</string>
-    <string name="theme_color_cryogenic">Cryogenic</string>
+    <string name="theme_color_cryogenic">ShadowXt</string>
     <string name="cryo_nav_home">Home</string>
     <string name="cryo_nav_versions">Versies</string>
     <string name="cryo_nav_download">Downloaden</string>
@@ -1574,24 +1574,24 @@
     <string name="cryo_gradient_custom_title">Eigen verloop</string>
     <string name="cryo_gradient_custom_summary">Kies tot 5 kleuren voor de verlopen van de launcher. Tik op een kleur om hem te bewerken, ▼ opent het palet.</string>
     <string name="cryo_gradient_presets">KANT-EN-KLARE VERLOPEN</string>
-    <string name="cryo_discord_app_id_summary">Optioneel. Standaard gebruikt de launcher de officiële Discord-app van Cryogenic Launcher. Plak alleen een ander Application ID als je je eigen app wilt gebruiken.</string>
+    <string name="cryo_discord_app_id_summary">Optioneel. Standaard gebruikt de launcher de officiële Discord-app van ShadowXt. Plak alleen een ander Application ID als je je eigen app wilt gebruiken.</string>
     <string name="cryo_web_home">Home</string>
     <string name="cryo_web_downloads">Downloads</string>
-    <string name="cryo_web_arrows">Cryogenic Pijlenpakket</string>
-    <string name="cryo_web_wallpapers">CryogenicLauncher-presets</string>
-    <string name="cryo_web_launchers">Cryogenic en overig</string>
+    <string name="cryo_web_arrows">ShadowXt Pijlenpakket</string>
+    <string name="cryo_web_wallpapers">ShadowXtLauncher-presets</string>
+    <string name="cryo_web_launchers">ShadowXt en overig</string>
     <string name="cryo_web_projects">Overig</string>
     <string name="cryo_web_discord">Discord</string>
     <string name="cryo_web_social">Sociale media</string>
     <string name="cryo_web_downloads_panel">DOWNLOADS // WACHTRIJ</string>
     <string name="cryo_web_download_failed">Mislukt</string>
-    <string name="cryo_web_download_done">Klaar · Download/Cryogenic</string>
+    <string name="cryo_web_download_done">Klaar · Download/ShadowXt</string>
     <string name="cryo_wardrobe_freeze">Stoppen</string>
     <string name="cryo_wardrobe_animate">Animeren</string>
     <string name="cryo_credit_elyby">Aanmelden met een Ely.by-account via de officiële authenticatieserver (authlib-injector)</string>
     <string name="cryo_update_kicker">SYSTEEM // UPDATES</string>
     <string name="cryo_update_title">Launcherupdates</string>
-    <string name="cryo_update_summary">De launcher controleert de releases van Cryogenic Launcher op GitHub en laat het weten als er een nieuwe versie is.</string>
+    <string name="cryo_update_summary">De launcher controleert de releases van ShadowXt op GitHub en laat het weten als er een nieuwe versie is.</string>
     <string name="cryo_update_auto">Automatisch controleren bij het openen van de launcher</string>
     <string name="cryo_update_check">Controleren op updates</string>
     <string name="cryo_update_releases">Releases bekijken op GitHub</string>
@@ -1731,7 +1731,7 @@
     <string name="cryo_shortcut_favorites">Favorieten</string>
     <string name="cryo_hero_wallpaper_title">Achtergrond van startpaneel</string>
     <string name="cryo_hero_wallpaper_summary">Afbeelding, GIF of video alleen voor dit paneel. Video\'s zijn altijd gedempt en de dekking hier staat los van de dekking van de launcherachtergrond.</string>
-    <string name="cryo_hero_wallpaper_state_default">Standaardafbeelding van Cryogenic in gebruik</string>
+    <string name="cryo_hero_wallpaper_state_default">Standaardafbeelding van ShadowXt in gebruik</string>
     <string name="cryo_hero_wallpaper_state_video">Huidige achtergrond: video (gedempt)</string>
     <string name="cryo_hero_wallpaper_restore">Standaard gebruiken</string>
     <string name="cryo_hero_wallpaper_opacity">Dekking van achtergrond</string>
@@ -1739,10 +1739,10 @@
     <string name="cryo_discord_summary">Toont op je Discord-profiel wanneer je in de launcher bent of speelt, met versie en loader. Gebruikt de Discord-app op deze telefoon, zonder om inlog of wachtwoord te vragen.</string>
     <string name="cryo_discord_not_installed">De Discord-app is niet gevonden op deze telefoon. Installeer Discord om je activiteit te tonen.</string>
     <string name="cryo_discord_app_id_title">ID van Discord-applicatie (optioneel)</string>
-    <string name="cryo_discord_in_launcher">In Cryogenic Launcher</string>
+    <string name="cryo_discord_in_launcher">In ShadowXt</string>
     <string name="cryo_discord_state_menu">Kiest wat te spelen</string>
     <string name="cryo_discord_playing_details">Speelt Minecraft %1$s</string>
-    <string name="cryo_discord_playing_state">%1$s · %2$s · via Cryogenic Launcher</string>
+    <string name="cryo_discord_playing_state">%1$s · %2$s · via ShadowXt</string>
     <string name="cryo_discord_state_server">Op server: %1$s</string>
     <string name="cryo_discord_state_singleplayer">Singleplayer</string>
     <string name="cryo_discord_server_lan">LAN-server</string>
@@ -1809,7 +1809,7 @@
     <string name="cryo_tiktok_partners">TikToks van communitypartners:</string>
     <string name="cryo_tiktok_open">Profiel openen</string>
     <string name="cryo_mouse_get_setas">Cursors van RussoViller downloaden</string>
-    <string name="cryo_web_downloading">%1$s downloaden naar Download/Cryogenic</string>
+    <string name="cryo_web_downloading">%1$s downloaden naar Download/ShadowXt</string>
     <string name="cryo_home_welcome">Welkom terug</string>
     <string name="cryo_home_guest">IJsreiziger</string>
     <string name="cryo_home_play">SPELEN</string>
@@ -1952,8 +1952,8 @@
     <string name="cryo_ysm_folder_items">%s items</string>
     <string name="cryo_mouse_studio_title">Stijl van virtuele muis</string>
     <string name="cryo_mouse_studio_summary">Wijzig elk type cursor van de virtuele muis met een stapsgewijze gids en geanimeerde voorbeelden.</string>
-    <string name="cryo_nick_title">Cryogenic-icoon bij de naam</string>
-    <string name="cryo_nick_summary">Toont het launcher-icoon naast de naam van iedereen die met Cryogenic speelt: wit = mobiel, blauw = pc</string>
+    <string name="cryo_nick_title">ShadowXt-icoon bij de naam</string>
+    <string name="cryo_nick_summary">Toont het launcher-icoon naast de naam van iedereen die met ShadowXt speelt: wit = mobiel, blauw = pc</string>
     <string name="cryo_nick_own">Mijn eigen naam zien</string>
     <string name="cryo_nick_own_summary">Toont je naam in de derde persoon. Beide gelden vanaf de volgende keer dat het spel opent.</string>
     <string name="terracotta_device_pc">PC</string>
@@ -2126,7 +2126,7 @@
     <string name="cryo_presets_importing">Voorinstelling importeren…</string>
     <string name="cryo_presets_exported">Voorinstelling geëxporteerd als .cryo-bestand!</string>
     <string name="cryo_presets_imported">Voorinstelling geïmporteerd! Tik op Voorinstelling toepassen om hem te gebruiken.</string>
-    <string name="cryo_presets_import_invalid">Dit bestand is geen Cryogenic-voorinstelling (.cryo).</string>
+    <string name="cryo_presets_import_invalid">Dit bestand is geen ShadowXt-voorinstelling (.cryo).</string>
     <string name="cryo_nav_donate">Doneren</string>
     <string name="cryo_donate_title">Steun Cryogenic</string>
     <string name="cryo_donate_summary">Je donatie helpt Cryogenic Launcher gratis te houden en beter te maken. Bedankt! ❤</string>
@@ -2620,7 +2620,7 @@
     <string name="cryo_gamepad_test_hint">Druk op knoppen en beweeg de sticks: alles wat Android van de controller ontvangt, verschijnt hier</string>
     <string name="cryo_gamepad_test_pressed">Ingedrukt: %1$s</string>
     <string name="cryo_gamepad_test_last">Laatste signaal: %1$s</string>
-    <string name="cryo_is_permission">Dit is de IS-versie van Cryogenic Launcher: spelbestanden (versies, mods, werelden, resourcepacks) worden bewaard in de map CryogenicLauncher van de interne opslag. Geef toegang tot alle bestanden zodat de launcher die map kan gebruiken. Zonder toestemming blijven de bestanden in de app-map (Android/data).</string>
+    <string name="cryo_is_permission">Dit is de IS-versie van ShadowXt: spelbestanden (versies, mods, werelden, resourcepacks) worden bewaard in de map ShadowXtLauncher van de interne opslag. Geef toegang tot alle bestanden zodat de launcher die map kan gebruiken. Zonder toestemming blijven de bestanden in de app-map (Android/data).</string>
     <string name="cryo_chunks_tool_shapes">Vormen</string>
     <string name="cryo_chunks_shape_rect">Vierkant</string>
     <string name="cryo_chunks_shape_circle">Cirkel</string>
@@ -2848,7 +2848,7 @@
     <string name="cryo_configs_import">Instellingen importeren (.cryoconf)</string>
     <string name="cryo_configs_imported">Instellingen geïmporteerd! Tik op Instellingen toepassen om ze te gebruiken.</string>
     <string name="cryo_configs_import_wrong">Hier kunnen alleen .cryoconf-bestanden worden geïmporteerd.</string>
-    <string name="cryo_configs_import_invalid">Dit bestand bevat geen geldige Cryogenic-instellingen.</string>
+    <string name="cryo_configs_import_invalid">Dit bestand bevat geen geldige ShadowXt-instellingen.</string>
     <string name="cryo_configs_saved">Instellingen opgeslagen!</string>
     <string name="cryo_configs_delete_confirm">De instellingen \"%1$s\" verwijderen? Dit kan niet ongedaan worden gemaakt.</string>
     <string name="cryo_configs_note">Opgeslagen instellingen blijven in de launcher. Exporteer ze om ze naar een andere telefoon mee te nemen of een back-up te bewaren.</string>
@@ -2954,7 +2954,7 @@
     <string name="cryo_hud_edit_in">Bewerken (%1$s)</string>
     <string name="cryo_hud_import_denied">Import geweigerd</string>
     <string name="cryo_hud_import_mismatch">Deze HUD hoort bij het %1$s-systeem en werkt niet in het %2$s-systeem.</string>
-    <string name="cryo_hud_import_not_pojav">Deze HUD is al in Cryogenic-formaat. Gebruik de gewone Importeren-knop.</string>
+    <string name="cryo_hud_import_not_pojav">Deze HUD is al in ShadowXt-formaat. Gebruik de gewone Importeren-knop.</string>
     <string name="cryo_hud_import_scheme">%1$s-HUD importeren</string>
     <string name="cryo_hud_list_fcl">FCL-HUD\'s</string>
     <string name="cryo_hud_list_pojarush">PojaRush-HUD\'s</string>
@@ -2967,7 +2967,7 @@
     <string name="cryo_hud_scheme_title">HUD-systeem</string>
     <string name="cryo_hud_template">Beginnen met</string>
     <string name="cryo_hud_template_empty">Leeg</string>
-    <string name="cryo_hud_template_starter">Cryogenic-start</string>
+    <string name="cryo_hud_template_starter">ShadowXt-start</string>
     <string name="hude_act_hide_hud">HUD verbergen</string>
     <string name="hude_act_keyboard">Toetsenbord</string>
     <string name="hude_act_menu">Menu</string>
@@ -3122,7 +3122,7 @@
     <string name="hude_move_bar">Verplaatsen</string>
     <string name="hude_show_bar">Werkbalk tonen</string>
     <string name="cryo_hud_import_sub">Bestand .json of .zip (met afbeeldingen)</string>
-    <string name="cryo_hud_convert_sub">Wordt automatisch omgezet naar het Cryogenic-formaat</string>
+    <string name="cryo_hud_convert_sub">Wordt automatisch omgezet naar het ShadowXt-formaat</string>
     <string name="cryo_cf_key_title">CurseForge API-sleutel</string>
     <string name="cryo_cf_key_summary">Met je eigen sleutel laadt de CurseForge-pagina direct van CurseForge (snel, actuele downloadaantallen) en telt elke download voor de maker. Zonder sleutel wordt een tragere mirror gebruikt.</string>
     <string name="cryo_cf_key_testing">Sleutel testen…</string>

@@ -730,7 +730,7 @@
     <string name="versions_config_microphone_check_summary">檢查系統麥克風是否可用，或確認啟動器是否已獲得麥克風權限。此檢查將確保您可以使用像 Simple Voice Chat 這樣需要使用麥克風的模組。</string>
     <string name="versions_export">匯出模組包</string>
     <string name="versions_export_type_mcbbs">MCBBS 模組包</string>
-    <string name="versions_export_type_mcbbs_summary">可被 Cryogenic、HMCL 等啟動器匯入</string>
+    <string name="versions_export_type_mcbbs_summary">可被 ShadowXt、HMCL 等啟動器匯入</string>
     <string name="versions_export_type_modrinth">Modrinth 模組包</string>
     <string name="versions_export_type_summary_common">可被常見的第三方啟動器匯入</string>
     <string name="versions_export_type_curseforge">CurseForge 模組包</string>
@@ -1573,18 +1573,18 @@
     <string name="cryo_gradient_custom_title">自訂漸層</string>
     <string name="cryo_gradient_custom_summary">為啟動器的漸層選擇最多 5 種顏色。點選顏色即可編輯，▼ 開啟色盤。</string>
     <string name="cryo_gradient_presets">現成漸層</string>
-    <string name="cryo_discord_app_id_summary">可選。預設使用 Cryogenic Launcher 官方 Discord 應用。僅在想使用自己的應用時才貼上其他 Application ID。</string>
+    <string name="cryo_discord_app_id_summary">可選。預設使用 ShadowXt 官方 Discord 應用。僅在想使用自己的應用時才貼上其他 Application ID。</string>
     <string name="cryo_web_home">首頁</string>
     <string name="cryo_web_downloads">下載</string>
-    <string name="cryo_web_arrows">Cryogenic 箭頭包</string>
-    <string name="cryo_web_wallpapers">CryogenicLauncher 預設</string>
-    <string name="cryo_web_launchers">Cryogenic 及其他</string>
+    <string name="cryo_web_arrows">ShadowXt 箭頭包</string>
+    <string name="cryo_web_wallpapers">ShadowXtLauncher 預設</string>
+    <string name="cryo_web_launchers">ShadowXt 及其他</string>
     <string name="cryo_web_projects">其他</string>
     <string name="cryo_web_discord">Discord</string>
     <string name="cryo_web_social">社交媒體</string>
     <string name="cryo_web_downloads_panel">下載 // 佇列</string>
     <string name="cryo_web_download_failed">失敗</string>
-    <string name="cryo_web_download_done">完成 · Download/Cryogenic</string>
+    <string name="cryo_web_download_done">完成 · Download/ShadowXt</string>
     <string name="cryo_web_preset_added">已新增預設：%1$s。點選開啟</string>
     <string name="cryo_web_presets_added">已新增 %1$d 個預設。點選開啟</string>
     <string name="cryo_wardrobe_freeze">停止</string>
@@ -1592,7 +1592,7 @@
     <string name="cryo_credit_elyby">透過官方認證伺服器（authlib-injector）登入 Ely.by 帳戶</string>
     <string name="cryo_update_kicker">系統 // 更新</string>
     <string name="cryo_update_title">啟動器更新</string>
-    <string name="cryo_update_summary">啟動器會檢查 Cryogenic Launcher 在 GitHub 上的釋出，並在有新版本時提醒你。</string>
+    <string name="cryo_update_summary">啟動器會檢查 ShadowXt 在 GitHub 上的釋出，並在有新版本時提醒你。</string>
     <string name="cryo_update_auto">開啟啟動器時自動檢查</string>
     <string name="cryo_update_check">檢查更新</string>
     <string name="cryo_update_releases">在 GitHub 檢視釋出</string>
@@ -1732,7 +1732,7 @@
     <string name="cryo_shortcut_favorites">收藏</string>
     <string name="cryo_hero_wallpaper_title">首頁面板桌布</string>
     <string name="cryo_hero_wallpaper_summary">僅用於此面板的圖片、GIF 或影片。影片始終靜音，此處的不透明度與啟動器背景的不透明度相互獨立。</string>
-    <string name="cryo_hero_wallpaper_state_default">正在使用 Cryogenic 預設圖片</string>
+    <string name="cryo_hero_wallpaper_state_default">正在使用 ShadowXt 預設圖片</string>
     <string name="cryo_hero_wallpaper_state_video">當前桌布：影片（靜音）</string>
     <string name="cryo_hero_wallpaper_restore">使用預設</string>
     <string name="cryo_hero_wallpaper_opacity">桌布不透明度</string>
@@ -1740,10 +1740,10 @@
     <string name="cryo_discord_summary">在你的 Discord 個人資料中顯示你正在使用啟動器或正在遊戲，並附帶版本和載入器。使用此手機上已安裝的 Discord 應用，無需登入或密碼。</string>
     <string name="cryo_discord_not_installed">此手機上未找到 Discord 應用。請安裝 Discord 以顯示你的活動。</string>
     <string name="cryo_discord_app_id_title">Discord 應用 ID（可選）</string>
-    <string name="cryo_discord_in_launcher">在 Cryogenic Launcher 中</string>
+    <string name="cryo_discord_in_launcher">在 ShadowXt 中</string>
     <string name="cryo_discord_state_menu">正在挑選要玩的內容</string>
     <string name="cryo_discord_playing_details">正在玩 Minecraft %1$s</string>
-    <string name="cryo_discord_playing_state">%1$s · %2$s · 透過 Cryogenic Launcher</string>
+    <string name="cryo_discord_playing_state">%1$s · %2$s · 透過 ShadowXt</string>
     <string name="cryo_discord_state_server">伺服器：%1$s</string>
     <string name="cryo_discord_state_singleplayer">單人遊戲</string>
     <string name="cryo_discord_server_lan">區域網路伺服器</string>
@@ -1813,7 +1813,7 @@
     <string name="cryo_tiktok_partners">社群合作伙伴的 TikTok：</string>
     <string name="cryo_tiktok_open">開啟首頁</string>
     <string name="cryo_mouse_get_setas">下載 RussoViller 的游標</string>
-    <string name="cryo_web_downloading">正在下載 %1$s 到 Download/Cryogenic</string>
+    <string name="cryo_web_downloading">正在下載 %1$s 到 Download/ShadowXt</string>
     <string name="cryo_home_welcome">歡迎回來</string>
     <string name="cryo_home_guest">冰原旅人</string>
     <string name="cryo_home_play">開始遊戲</string>
@@ -1956,8 +1956,8 @@
     <string name="cryo_ysm_folder_items">%s 項</string>
     <string name="cryo_mouse_studio_title">虛擬滑鼠樣式</string>
     <string name="cryo_mouse_studio_summary">透過分步指南和動畫示例更換虛擬滑鼠的每種游標。</string>
-    <string name="cryo_nick_title">名稱旁的 Cryogenic 圖示</string>
-    <string name="cryo_nick_summary">在使用 Cryogenic 的玩家名稱旁顯示啟動器圖示：白色 = 手機，藍色 = 電腦</string>
+    <string name="cryo_nick_title">名稱旁的 ShadowXt 圖示</string>
+    <string name="cryo_nick_summary">在使用 ShadowXt 的玩家名稱旁顯示啟動器圖示：白色 = 手機，藍色 = 電腦</string>
     <string name="cryo_nick_own">顯示自己的名稱</string>
     <string name="cryo_nick_own_summary">第三人稱視角下顯示你的名稱。兩個選項都在下次開啟遊戲時生效。</string>
     <string name="terracotta_device_pc">電腦</string>
@@ -2130,7 +2130,7 @@
     <string name="cryo_presets_importing">正在匯入預設…</string>
     <string name="cryo_presets_exported">預設已匯出為 .cryo 檔案！</string>
     <string name="cryo_presets_imported">預設已匯入！點擊「套用預設」來使用。</string>
-    <string name="cryo_presets_import_invalid">此檔案不是 Cryogenic 預設 (.cryo)。</string>
+    <string name="cryo_presets_import_invalid">此檔案不是 ShadowXt 預設 (.cryo)。</string>
     <string name="cryo_nav_donate">贊助</string>
     <string name="cryo_donate_title">支持 Cryogenic</string>
     <string name="cryo_donate_summary">你的贊助能讓 Cryogenic Launcher 保持免費並持續改進。謝謝！❤</string>
@@ -2625,7 +2625,7 @@
     <string name="cryo_gamepad_test_hint">按下按鍵、推動搖桿：Android 從手把收到的一切都會顯示在這裡</string>
     <string name="cryo_gamepad_test_pressed">按下：%1$s</string>
     <string name="cryo_gamepad_test_last">最後訊號：%1$s</string>
-    <string name="cryo_is_permission">這是 Cryogenic Launcher 的 IS 版本：遊戲檔案（版本、模組、世界、資源包）儲存在內部儲存空間的 CryogenicLauncher 資料夾中。請允許存取所有檔案，讓啟動器使用該資料夾。否則檔案會留在應用程式資料夾（Android/data）中。</string>
+    <string name="cryo_is_permission">這是 ShadowXt 的 IS 版本：遊戲檔案（版本、模組、世界、資源包）儲存在內部儲存空間的 ShadowXtLauncher 資料夾中。請允許存取所有檔案，讓啟動器使用該資料夾。否則檔案會留在應用程式資料夾（Android/data）中。</string>
     <string name="cryo_chunks_tool_shapes">形狀</string>
     <string name="cryo_chunks_shape_rect">方形</string>
     <string name="cryo_chunks_shape_circle">圓形</string>
@@ -2853,7 +2853,7 @@
     <string name="cryo_configs_import">匯入設定（.cryoconf）</string>
     <string name="cryo_configs_imported">設定已匯入！點選套用設定即可使用。</string>
     <string name="cryo_configs_import_wrong">這裡只能匯入 .cryoconf 檔案。</string>
-    <string name="cryo_configs_import_invalid">此檔案不是有效的 Cryogenic 設定。</string>
+    <string name="cryo_configs_import_invalid">此檔案不是有效的 ShadowXt 設定。</string>
     <string name="cryo_configs_saved">設定已儲存！</string>
     <string name="cryo_configs_delete_confirm">刪除設定「%1$s」？此操作無法復原。</string>
     <string name="cryo_configs_note">儲存的設定會留在啟動器中。匯出後可以帶到另一支手機或作為備份。</string>
@@ -2959,7 +2959,7 @@
     <string name="cryo_hud_edit_in">編輯（%1$s）</string>
     <string name="cryo_hud_import_denied">匯入遭拒</string>
     <string name="cryo_hud_import_mismatch">此 HUD 屬於 %1$s 系統，無法在 %2$s 系統中使用。</string>
-    <string name="cryo_hud_import_not_pojav">此 HUD 已是 Cryogenic 格式，請使用一般的匯入按鈕。</string>
+    <string name="cryo_hud_import_not_pojav">此 HUD 已是 ShadowXt 格式，請使用一般的匯入按鈕。</string>
     <string name="cryo_hud_import_scheme">匯入 %1$s HUD</string>
     <string name="cryo_hud_list_fcl">FCL HUD</string>
     <string name="cryo_hud_list_pojarush">PojaRush HUD</string>
@@ -2972,7 +2972,7 @@
     <string name="cryo_hud_scheme_title">HUD 系統</string>
     <string name="cryo_hud_template">起始範本</string>
     <string name="cryo_hud_template_empty">空白</string>
-    <string name="cryo_hud_template_starter">Cryogenic 初始配置</string>
+    <string name="cryo_hud_template_starter">ShadowXt 初始配置</string>
     <string name="hude_act_hide_hud">隱藏 HUD</string>
     <string name="hude_act_keyboard">鍵盤</string>
     <string name="hude_act_menu">選單</string>
@@ -3127,7 +3127,7 @@
     <string name="hude_move_bar">移動</string>
     <string name="hude_show_bar">顯示工具列</string>
     <string name="cryo_hud_import_sub">檔案 .json 或 .zip（含圖片）</string>
-    <string name="cryo_hud_convert_sub">自動轉換為 Cryogenic 格式</string>
+    <string name="cryo_hud_convert_sub">自動轉換為 ShadowXt 格式</string>
     <string name="cryo_cf_key_title">CurseForge API 金鑰</string>
     <string name="cryo_cf_key_summary">使用自己的金鑰時，CurseForge 頁面直接從 CurseForge 載入（更快，下載數即時），每次下載都會計入作者。沒有金鑰時使用較慢的鏡像。</string>
     <string name="cryo_cf_key_testing">正在測試金鑰…</string>

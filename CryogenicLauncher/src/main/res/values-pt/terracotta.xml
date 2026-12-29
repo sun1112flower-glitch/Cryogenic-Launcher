@@ -78,7 +78,7 @@
     <string name="terracotta_tutorial_step_open_multiplayer_menu">- Inicie o jogo e, em seguida, encontre e abra o menu multijogador no jogo</string>
     <string name="terracotta_tutorial_step_vpn_permission">- Se solicitado a conceder permissão à VPN, permita; caso contrário, não funcionará corretamente</string>
     <string name="terracotta_tutorial_step_offline_account_support">- Este software suporta offline contas</string>
-    <string name="terracotta_tutorial_step_interoperability">- Este software suporta interoperabilidade com o Cryogenic Launcher de PC (CrossPlay) e com softwares como FCL, HMCL e PCL CE (Terracotta) que suportam o protocolo Scaffolding</string>
+    <string name="terracotta_tutorial_step_interoperability">- Este software suporta interoperabilidade com o ShadowXt de PC (CrossPlay) e com softwares como FCL, HMCL e PCL CE (Terracotta) que suportam o protocolo Scaffolding</string>
     <string name="terracotta_tutorial_host_step_become_host">- Toque em \"Quero hospedar uma sessão\" e escaneie a porta do jogo</string>
     <string name="terracotta_tutorial_host_step_open_lan">- Entre no seu mundo e habilite Abrir para LAN no menu de pausa</string>
     <string name="terracotta_tutorial_host_step_copy_invite">- Aguarde um momento para que o código de convite seja copiado automaticamente; caso contrário, você pode copiá-lo do menu multijogador</string>

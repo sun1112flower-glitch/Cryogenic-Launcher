@@ -731,7 +731,7 @@
     <string name="versions_config_microphone_check_summary">Tarkista, onko järjestelmän mikrofoni käytettävissä ja onko käynnistimellä mikrofonilupa. Näin voit käyttää mikrofonia vaativia modeja, kuten Simple Voice Chatia.</string>
     <string name="versions_export">Vie modipaketti</string>
     <string name="versions_export_type_mcbbs">MCBBS-modipaketti</string>
-    <string name="versions_export_type_mcbbs_summary">Voidaan tuoda Cryogeniciin, HMCL:ään ja muihin käynnistimiin</string>
+    <string name="versions_export_type_mcbbs_summary">Voidaan tuoda ShadowXtiin, HMCL:ään ja muihin käynnistimiin</string>
     <string name="versions_export_type_modrinth">Modrinth-modipaketti</string>
     <string name="versions_export_type_summary_common">Voidaan tuoda yleisiin kolmannen osapuolen käynnistimiin</string>
     <string name="versions_export_type_curseforge">CurseForge-modipaketti</string>
@@ -1516,7 +1516,7 @@
     <string name="guide_tip_blank">Napauta tyhjää kohtaa jatkaaksesi</string>
     <string name="guide_tip_finish">Napauta tyhjää kohtaa lopettaaksesi oppaan</string>
     <string name="about_cryogenic_author_text">Kehittäjä: RussoViller</string>
-    <string name="theme_color_cryogenic">Cryogenic</string>
+    <string name="theme_color_cryogenic">ShadowXt</string>
     <string name="cryo_nav_home">Koti</string>
     <string name="cryo_nav_versions">Versiot</string>
     <string name="cryo_nav_download">Lataa</string>
@@ -1574,24 +1574,24 @@
     <string name="cryo_gradient_custom_title">Oma liukuväri</string>
     <string name="cryo_gradient_custom_summary">Valitse enintään 5 väriä käynnistimen liukuväreihin. Napauta väriä muokataksesi sitä, ▼ avaa paletin.</string>
     <string name="cryo_gradient_presets">VALMIIT LIUKUVÄRIT</string>
-    <string name="cryo_discord_app_id_summary">Valinnainen. Oletuksena käynnistin käyttää Cryogenic Launcherin virallista Discord-sovellusta. Liitä toinen Application ID vain, jos haluat käyttää omaa sovellustasi.</string>
+    <string name="cryo_discord_app_id_summary">Valinnainen. Oletuksena käynnistin käyttää ShadowXtin virallista Discord-sovellusta. Liitä toinen Application ID vain, jos haluat käyttää omaa sovellustasi.</string>
     <string name="cryo_web_home">Koti</string>
     <string name="cryo_web_downloads">Lataukset</string>
-    <string name="cryo_web_arrows">Cryogenic-nuolipaketti</string>
-    <string name="cryo_web_wallpapers">CryogenicLauncher-esiasetukset</string>
-    <string name="cryo_web_launchers">Cryogenic ja muut</string>
+    <string name="cryo_web_arrows">ShadowXt-nuolipaketti</string>
+    <string name="cryo_web_wallpapers">ShadowXtLauncher-esiasetukset</string>
+    <string name="cryo_web_launchers">ShadowXt ja muut</string>
     <string name="cryo_web_projects">Muut</string>
     <string name="cryo_web_discord">Discord</string>
     <string name="cryo_web_social">Sosiaalinen media</string>
     <string name="cryo_web_downloads_panel">LATAUKSET // JONO</string>
     <string name="cryo_web_download_failed">Epäonnistui</string>
-    <string name="cryo_web_download_done">Valmis · Download/Cryogenic</string>
+    <string name="cryo_web_download_done">Valmis · Download/ShadowXt</string>
     <string name="cryo_wardrobe_freeze">Pysäytä</string>
     <string name="cryo_wardrobe_animate">Animoi</string>
     <string name="cryo_credit_elyby">Ely.by-tilillä kirjautuminen virallisen tunnistuspalvelimen kautta (authlib-injector)</string>
     <string name="cryo_update_kicker">JÄRJESTELMÄ // PÄIVITYKSET</string>
     <string name="cryo_update_title">Käynnistimen päivitykset</string>
-    <string name="cryo_update_summary">Käynnistin tarkistaa Cryogenic Launcherin julkaisut GitHubista ja ilmoittaa, kun uusi versio on saatavilla.</string>
+    <string name="cryo_update_summary">Käynnistin tarkistaa ShadowXtin julkaisut GitHubista ja ilmoittaa, kun uusi versio on saatavilla.</string>
     <string name="cryo_update_auto">Tarkista automaattisesti, kun käynnistin avataan</string>
     <string name="cryo_update_check">Tarkista päivitykset</string>
     <string name="cryo_update_releases">Näytä julkaisut GitHubissa</string>
@@ -1731,7 +1731,7 @@
     <string name="cryo_shortcut_favorites">Suosikit</string>
     <string name="cryo_hero_wallpaper_title">Aloituspaneelin taustakuva</string>
     <string name="cryo_hero_wallpaper_summary">Kuva, GIF tai video vain tälle paneelille. Videot ovat aina mykistettyjä, ja tämän peittävyys on erillinen käynnistimen taustan peittävyydestä.</string>
-    <string name="cryo_hero_wallpaper_state_default">Käytössä Cryogenicin oletuskuva</string>
+    <string name="cryo_hero_wallpaper_state_default">Käytössä ShadowXtin oletuskuva</string>
     <string name="cryo_hero_wallpaper_state_video">Nykyinen taustakuva: video (mykistetty)</string>
     <string name="cryo_hero_wallpaper_restore">Käytä oletusta</string>
     <string name="cryo_hero_wallpaper_opacity">Taustakuvan peittävyys</string>
@@ -1739,10 +1739,10 @@
     <string name="cryo_discord_summary">Näyttää Discord-profiilissasi, kun olet käynnistimessä tai pelaat, version ja lataajan kera. Käyttää tähän puhelimeen asennettua Discord-sovellusta pyytämättä kirjautumista tai salasanaa.</string>
     <string name="cryo_discord_not_installed">Discord-sovellusta ei löytynyt tästä puhelimesta. Asenna Discord näyttääksesi toimintasi.</string>
     <string name="cryo_discord_app_id_title">Discord-sovelluksen ID (valinnainen)</string>
-    <string name="cryo_discord_in_launcher">Cryogenic Launcherissa</string>
+    <string name="cryo_discord_in_launcher">ShadowXtissa</string>
     <string name="cryo_discord_state_menu">Valitsee, mitä pelata</string>
     <string name="cryo_discord_playing_details">Pelaa Minecraft %1$s</string>
-    <string name="cryo_discord_playing_state">%1$s · %2$s · Cryogenic Launcherilla</string>
+    <string name="cryo_discord_playing_state">%1$s · %2$s · ShadowXtilla</string>
     <string name="cryo_discord_state_server">Palvelimella: %1$s</string>
     <string name="cryo_discord_state_singleplayer">Yksinpeli</string>
     <string name="cryo_discord_server_lan">LAN-palvelin</string>
@@ -1809,7 +1809,7 @@
     <string name="cryo_tiktok_partners">Yhteisökumppaneiden TikTokit:</string>
     <string name="cryo_tiktok_open">Avaa profiili</string>
     <string name="cryo_mouse_get_setas">Lataa RussoVillerin osoittimet</string>
-    <string name="cryo_web_downloading">Ladataan %1$s kansioon Download/Cryogenic</string>
+    <string name="cryo_web_downloading">Ladataan %1$s kansioon Download/ShadowXt</string>
     <string name="cryo_home_welcome">Tervetuloa takaisin</string>
     <string name="cryo_home_guest">Jäämatkaaja</string>
     <string name="cryo_home_play">PELAA</string>
@@ -1952,8 +1952,8 @@
     <string name="cryo_ysm_folder_items">%s kohdetta</string>
     <string name="cryo_mouse_studio_title">Virtuaalisen hiiren tyyli</string>
     <string name="cryo_mouse_studio_summary">Vaihda virtuaalisen hiiren jokainen osoitintyyppi vaiheittaisen oppaan ja animoitujen esimerkkien avulla.</string>
-    <string name="cryo_nick_title">Cryogenic-kuvake nimen vieressä</string>
-    <string name="cryo_nick_summary">Näyttää käynnistimen kuvakkeen kaikkien Cryogenicilla pelaavien nimen vieressä: valkoinen = puhelin, sininen = PC</string>
+    <string name="cryo_nick_title">ShadowXt-kuvake nimen vieressä</string>
+    <string name="cryo_nick_summary">Näyttää käynnistimen kuvakkeen kaikkien ShadowXtilla pelaavien nimen vieressä: valkoinen = puhelin, sininen = PC</string>
     <string name="cryo_nick_own">Näe oma nimeni</string>
     <string name="cryo_nick_own_summary">Näyttää nimesi kolmannessa persoonassa. Molemmat tulevat voimaan, kun peli avataan seuraavan kerran.</string>
     <string name="terracotta_device_pc">PC</string>
@@ -2126,7 +2126,7 @@
     <string name="cryo_presets_importing">Tuodaan esiasetusta…</string>
     <string name="cryo_presets_exported">Esiasetus viety .cryo-tiedostona!</string>
     <string name="cryo_presets_imported">Esiasetus tuotu! Napauta Käytä esiasetusta ottaaksesi sen käyttöön.</string>
-    <string name="cryo_presets_import_invalid">Tämä tiedosto ei ole Cryogenic-esiasetus (.cryo).</string>
+    <string name="cryo_presets_import_invalid">Tämä tiedosto ei ole ShadowXt-esiasetus (.cryo).</string>
     <string name="cryo_nav_donate">Lahjoita</string>
     <string name="cryo_donate_title">Tue Cryogenicia</string>
     <string name="cryo_donate_summary">Lahjoituksesi auttaa pitämään Cryogenic Launcherin ilmaisena ja parantamaan sitä. Kiitos! ❤</string>
@@ -2620,7 +2620,7 @@
     <string name="cryo_gamepad_test_hint">Paina painikkeita ja liikuta sauvoja: kaikki, mitä Android saa ohjaimelta, näkyy tässä</string>
     <string name="cryo_gamepad_test_pressed">Painettu: %1$s</string>
     <string name="cryo_gamepad_test_last">Viimeisin signaali: %1$s</string>
-    <string name="cryo_is_permission">Tämä on Cryogenic Launcherin IS-versio: pelitiedostot (versiot, modit, maailmat, resurssipaketit) tallennetaan sisäisen tallennustilan CryogenicLauncher-kansioon. Salli pääsy kaikkiin tiedostoihin, jotta käynnistin voi käyttää kansiota. Ilman sitä tiedostot jäävät sovelluksen kansioon (Android/data).</string>
+    <string name="cryo_is_permission">Tämä on ShadowXtin IS-versio: pelitiedostot (versiot, modit, maailmat, resurssipaketit) tallennetaan sisäisen tallennustilan ShadowXtLauncher-kansioon. Salli pääsy kaikkiin tiedostoihin, jotta käynnistin voi käyttää kansiota. Ilman sitä tiedostot jäävät sovelluksen kansioon (Android/data).</string>
     <string name="cryo_chunks_tool_shapes">Muodot</string>
     <string name="cryo_chunks_shape_rect">Neliö</string>
     <string name="cryo_chunks_shape_circle">Ympyrä</string>
@@ -2848,7 +2848,7 @@
     <string name="cryo_configs_import">Tuo asetukset (.cryoconf)</string>
     <string name="cryo_configs_imported">Asetukset tuotiin! Napauta Ota asetukset käyttöön käyttääksesi niitä.</string>
     <string name="cryo_configs_import_wrong">Tänne voi tuoda vain .cryoconf-tiedostoja.</string>
-    <string name="cryo_configs_import_invalid">Tämä tiedosto ei sisällä kelvollisia Cryogenic-asetuksia.</string>
+    <string name="cryo_configs_import_invalid">Tämä tiedosto ei sisällä kelvollisia ShadowXt-asetuksia.</string>
     <string name="cryo_configs_saved">Asetukset tallennettu!</string>
     <string name="cryo_configs_delete_confirm">Poistetaanko asetukset \"%1$s\"? Tätä ei voi kumota.</string>
     <string name="cryo_configs_note">Tallennetut asetukset pysyvät käynnistimessä. Vie ne siirtääksesi toiseen puhelimeen tai pitääksesi varmuuskopion.</string>
@@ -2954,7 +2954,7 @@
     <string name="cryo_hud_edit_in">Muokkaa (%1$s)</string>
     <string name="cryo_hud_import_denied">Tuonti estetty</string>
     <string name="cryo_hud_import_mismatch">Tämä HUD kuuluu %1$s-järjestelmään, se ei toimi %2$s-järjestelmässä.</string>
-    <string name="cryo_hud_import_not_pojav">Tämä HUD on jo Cryogenic-muodossa. Käytä tavallista Tuo-painiketta.</string>
+    <string name="cryo_hud_import_not_pojav">Tämä HUD on jo ShadowXt-muodossa. Käytä tavallista Tuo-painiketta.</string>
     <string name="cryo_hud_import_scheme">Tuo %1$s-HUD</string>
     <string name="cryo_hud_list_fcl">FCL-HUDit</string>
     <string name="cryo_hud_list_pojarush">PojaRush-HUDit</string>
@@ -2967,7 +2967,7 @@
     <string name="cryo_hud_scheme_title">HUD-järjestelmä</string>
     <string name="cryo_hud_template">Aloita</string>
     <string name="cryo_hud_template_empty">Tyhjä</string>
-    <string name="cryo_hud_template_starter">Cryogenic-pohja</string>
+    <string name="cryo_hud_template_starter">ShadowXt-pohja</string>
     <string name="hude_act_hide_hud">Piilota HUD</string>
     <string name="hude_act_keyboard">Näppäimistö</string>
     <string name="hude_act_menu">Valikko</string>
@@ -3122,7 +3122,7 @@
     <string name="hude_move_bar">Siirrä</string>
     <string name="hude_show_bar">Näytä työkalurivi</string>
     <string name="cryo_hud_import_sub">Tiedosto .json tai .zip (kuvineen)</string>
-    <string name="cryo_hud_convert_sub">Muunnetaan automaattisesti Cryogenic-muotoon</string>
+    <string name="cryo_hud_convert_sub">Muunnetaan automaattisesti ShadowXt-muotoon</string>
     <string name="cryo_cf_key_title">CurseForge API -avain</string>
     <string name="cryo_cf_key_summary">Omalla avaimella CurseForge-sivu latautuu suoraan CurseForgesta (nopea, ajantasaiset latausmäärät) ja jokainen lataus lasketaan tekijälle. Ilman avainta käytetään hitaampaa peilipalvelinta.</string>
     <string name="cryo_cf_key_testing">Testataan avainta…</string>

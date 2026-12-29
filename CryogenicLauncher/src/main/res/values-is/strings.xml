@@ -731,7 +731,7 @@
     <string name="versions_config_microphone_check_summary">Athugar hvort hljóðnemi kerfisins sé tiltækur og hvort ræsiforritið hafi hljóðnemaheimild. Þá geturðu notað mods eins og Simple Voice Chat sem þurfa hljóðnema.</string>
     <string name="versions_export">Flytja út viðbótapakka</string>
     <string name="versions_export_type_mcbbs">MCBBS-viðbótapakki</string>
-    <string name="versions_export_type_mcbbs_summary">Hægt að flytja inn í Cryogenic, HMCL og önnur ræsiforrit</string>
+    <string name="versions_export_type_mcbbs_summary">Hægt að flytja inn í ShadowXt, HMCL og önnur ræsiforrit</string>
     <string name="versions_export_type_modrinth">Modrinth-viðbótapakki</string>
     <string name="versions_export_type_summary_common">Hægt að flytja inn í algeng ræsiforrit þriðja aðila</string>
     <string name="versions_export_type_curseforge">CurseForge-viðbótapakki</string>
@@ -1516,7 +1516,7 @@
     <string name="guide_tip_blank">Ýttu á autt svæði til að halda áfram</string>
     <string name="guide_tip_finish">Ýttu á autt svæði til að ljúka leiðsögninni</string>
     <string name="about_cryogenic_author_text">Þróað af RussoViller</string>
-    <string name="theme_color_cryogenic">Cryogenic</string>
+    <string name="theme_color_cryogenic">ShadowXt</string>
     <string name="cryo_nav_home">Heim</string>
     <string name="cryo_nav_versions">Útgáfur</string>
     <string name="cryo_nav_download">Sækja</string>
@@ -1574,24 +1574,24 @@
     <string name="cryo_gradient_custom_title">Sérsniðinn litastigull</string>
     <string name="cryo_gradient_custom_summary">Veldu allt að 5 liti fyrir litastigla ræsiforritsins. Ýttu á lit til að breyta honum, ▼ opnar litaspjaldið.</string>
     <string name="cryo_gradient_presets">TILBÚNIR LITASTIGLAR</string>
-    <string name="cryo_discord_app_id_summary">Valfrjálst. Sjálfgefið notar ræsiforritið opinbera Discord-forrit Cryogenic Launcher. Límdu aðeins inn annað Application ID ef þú vilt nota þitt eigið forrit.</string>
+    <string name="cryo_discord_app_id_summary">Valfrjálst. Sjálfgefið notar ræsiforritið opinbera Discord-forrit ShadowXt. Límdu aðeins inn annað Application ID ef þú vilt nota þitt eigið forrit.</string>
     <string name="cryo_web_home">Heim</string>
     <string name="cryo_web_downloads">Niðurhal</string>
-    <string name="cryo_web_arrows">Cryogenic örvapakki</string>
-    <string name="cryo_web_wallpapers">CryogenicLauncher forstillingar</string>
-    <string name="cryo_web_launchers">Cryogenic og annað</string>
+    <string name="cryo_web_arrows">ShadowXt örvapakki</string>
+    <string name="cryo_web_wallpapers">ShadowXtLauncher forstillingar</string>
+    <string name="cryo_web_launchers">ShadowXt og annað</string>
     <string name="cryo_web_projects">Annað</string>
     <string name="cryo_web_discord">Discord</string>
     <string name="cryo_web_social">Samfélagsmiðlar</string>
     <string name="cryo_web_downloads_panel">NIÐURHAL // RÖÐ</string>
     <string name="cryo_web_download_failed">Mistókst</string>
-    <string name="cryo_web_download_done">Lokið · Download/Cryogenic</string>
+    <string name="cryo_web_download_done">Lokið · Download/ShadowXt</string>
     <string name="cryo_wardrobe_freeze">Stöðva</string>
     <string name="cryo_wardrobe_animate">Hreyfa</string>
     <string name="cryo_credit_elyby">Innskráning með Ely.by-reikningi gegnum opinberan auðkenningarþjón (authlib-injector)</string>
     <string name="cryo_update_kicker">KERFI // UPPFÆRSLUR</string>
     <string name="cryo_update_title">Uppfærslur ræsiforrits</string>
-    <string name="cryo_update_summary">Ræsiforritið athugar útgáfur Cryogenic Launcher á GitHub og lætur þig vita þegar ný útgáfa er tiltæk.</string>
+    <string name="cryo_update_summary">Ræsiforritið athugar útgáfur ShadowXt á GitHub og lætur þig vita þegar ný útgáfa er tiltæk.</string>
     <string name="cryo_update_auto">Athuga sjálfkrafa þegar ræsiforritið opnast</string>
     <string name="cryo_update_check">Leita að uppfærslum</string>
     <string name="cryo_update_releases">Skoða útgáfur á GitHub</string>
@@ -1731,7 +1731,7 @@
     <string name="cryo_shortcut_favorites">Eftirlæti</string>
     <string name="cryo_hero_wallpaper_title">Bakgrunnur heimaspjalds</string>
     <string name="cryo_hero_wallpaper_summary">Mynd, GIF eða myndband aðeins fyrir þetta spjald. Myndbönd eru alltaf hljóðlaus og ógegnsæið hér er aðskilið frá ógegnsæi bakgrunns ræsiforritsins.</string>
-    <string name="cryo_hero_wallpaper_state_default">Notar sjálfgefna mynd Cryogenic</string>
+    <string name="cryo_hero_wallpaper_state_default">Notar sjálfgefna mynd ShadowXt</string>
     <string name="cryo_hero_wallpaper_state_video">Núverandi bakgrunnur: myndband (hljóðlaust)</string>
     <string name="cryo_hero_wallpaper_restore">Nota sjálfgefið</string>
     <string name="cryo_hero_wallpaper_opacity">Ógegnsæi bakgrunns</string>
@@ -1739,10 +1739,10 @@
     <string name="cryo_discord_summary">Sýnir á Discord-prófílnum þínum þegar þú ert í ræsiforritinu eða að spila, með útgáfu og hleðsla. Notar Discord-forritið í þessum síma, án þess að biðja um innskráningu eða lykilorð.</string>
     <string name="cryo_discord_not_installed">Discord-forritið fannst ekki í þessum síma. Settu upp Discord til að sýna virknina þína.</string>
     <string name="cryo_discord_app_id_title">Auðkenni Discord-forrits (valfrjálst)</string>
-    <string name="cryo_discord_in_launcher">Í Cryogenic Launcher</string>
+    <string name="cryo_discord_in_launcher">Í ShadowXt</string>
     <string name="cryo_discord_state_menu">Velur hvað á að spila</string>
     <string name="cryo_discord_playing_details">Spilar Minecraft %1$s</string>
-    <string name="cryo_discord_playing_state">%1$s · %2$s · gegnum Cryogenic Launcher</string>
+    <string name="cryo_discord_playing_state">%1$s · %2$s · gegnum ShadowXt</string>
     <string name="cryo_discord_state_server">Á þjóni: %1$s</string>
     <string name="cryo_discord_state_singleplayer">Einspilun</string>
     <string name="cryo_discord_server_lan">LAN-þjónn</string>
@@ -1809,7 +1809,7 @@
     <string name="cryo_tiktok_partners">TikTok samstarfsaðila samfélagsins:</string>
     <string name="cryo_tiktok_open">Opna prófíl</string>
     <string name="cryo_mouse_get_setas">Sækja bendla RussoViller</string>
-    <string name="cryo_web_downloading">Sækir %1$s í Download/Cryogenic</string>
+    <string name="cryo_web_downloading">Sækir %1$s í Download/ShadowXt</string>
     <string name="cryo_home_welcome">Velkomin(n) aftur</string>
     <string name="cryo_home_guest">Ísferðalangur</string>
     <string name="cryo_home_play">SPILA</string>
@@ -1952,8 +1952,8 @@
     <string name="cryo_ysm_folder_items">%s atriði</string>
     <string name="cryo_mouse_studio_title">Stíll sýndarmúsar</string>
     <string name="cryo_mouse_studio_summary">Breyttu hverri gerð bendils sýndarmúsarinnar með leiðsögn skref fyrir skref og hreyfðum dæmum.</string>
-    <string name="cryo_nick_title">Cryogenic-tákn við nafnið</string>
-    <string name="cryo_nick_summary">Sýnir tákn ræsisins við nafn allra sem spila með Cryogenic: hvítt = sími, blátt = tölva</string>
+    <string name="cryo_nick_title">ShadowXt-tákn við nafnið</string>
+    <string name="cryo_nick_summary">Sýnir tákn ræsisins við nafn allra sem spila með ShadowXt: hvítt = sími, blátt = tölva</string>
     <string name="cryo_nick_own">Sjá mitt eigið nafn</string>
     <string name="cryo_nick_own_summary">Sýnir nafnið þitt í þriðju persónu. Hvort tveggja gildir næst þegar leikurinn opnast.</string>
     <string name="terracotta_device_pc">Tölva</string>
@@ -2126,7 +2126,7 @@
     <string name="cryo_presets_importing">Flytur inn forstillingu…</string>
     <string name="cryo_presets_exported">Forstilling flutt út sem .cryo-skrá!</string>
     <string name="cryo_presets_imported">Forstilling flutt inn! Ýttu á Nota forstillingu til að nota hana.</string>
-    <string name="cryo_presets_import_invalid">Þessi skrá er ekki Cryogenic-forstilling (.cryo).</string>
+    <string name="cryo_presets_import_invalid">Þessi skrá er ekki ShadowXt-forstilling (.cryo).</string>
     <string name="cryo_nav_donate">Styrkja</string>
     <string name="cryo_donate_title">Styrktu Cryogenic</string>
     <string name="cryo_donate_summary">Framlag þitt hjálpar Cryogenic Launcher að vera ókeypis og verða betra. Takk! ❤</string>
@@ -2620,7 +2620,7 @@
     <string name="cryo_gamepad_test_hint">Ýttu á hnappana og hreyfðu pinnana: allt sem Android fær frá stýringunni birtist hér</string>
     <string name="cryo_gamepad_test_pressed">Ýtt á: %1$s</string>
     <string name="cryo_gamepad_test_last">Síðasta merki: %1$s</string>
-    <string name="cryo_is_permission">Þetta er IS-útgáfa Cryogenic Launcher: leikjaskrár (útgáfur, mods, heimar, auðlindapakkar) eru geymdar í CryogenicLauncher-möppu innri geymslu. Leyfðu aðgang að öllum skrám svo ræsiforritið geti notað þá möppu. Án þess verða skrárnar áfram í möppu forritsins (Android/data).</string>
+    <string name="cryo_is_permission">Þetta er IS-útgáfa ShadowXt: leikjaskrár (útgáfur, mods, heimar, auðlindapakkar) eru geymdar í ShadowXtLauncher-möppu innri geymslu. Leyfðu aðgang að öllum skrám svo ræsiforritið geti notað þá möppu. Án þess verða skrárnar áfram í möppu forritsins (Android/data).</string>
     <string name="cryo_chunks_tool_shapes">Form</string>
     <string name="cryo_chunks_shape_rect">Ferningur</string>
     <string name="cryo_chunks_shape_circle">Hringur</string>
@@ -2848,7 +2848,7 @@
     <string name="cryo_configs_import">Flytja inn stillingar (.cryoconf)</string>
     <string name="cryo_configs_imported">Stillingar fluttar inn! Ýttu á Nota stillingar til að nota þær.</string>
     <string name="cryo_configs_import_wrong">Aðeins er hægt að flytja inn .cryoconf-skrár hér.</string>
-    <string name="cryo_configs_import_invalid">Þessi skrá inniheldur ekki gildar Cryogenic-stillingar.</string>
+    <string name="cryo_configs_import_invalid">Þessi skrá inniheldur ekki gildar ShadowXt-stillingar.</string>
     <string name="cryo_configs_saved">Stillingar vistaðar!</string>
     <string name="cryo_configs_delete_confirm">Eyða stillingunum \"%1$s\"? Ekki er hægt að afturkalla þetta.</string>
     <string name="cryo_configs_note">Vistaðar stillingar haldast í ræsiforritinu. Fluttu þær út til að taka þær í annan síma eða eiga afrit.</string>
@@ -2954,7 +2954,7 @@
     <string name="cryo_hud_edit_in">Breyta (%1$s)</string>
     <string name="cryo_hud_import_denied">Innflutningi hafnað</string>
     <string name="cryo_hud_import_mismatch">Þetta HUD tilheyrir %1$s kerfinu og virkar ekki í %2$s kerfinu.</string>
-    <string name="cryo_hud_import_not_pojav">Þetta HUD er þegar á Cryogenic sniði. Notaðu venjulega Flytja inn hnappinn.</string>
+    <string name="cryo_hud_import_not_pojav">Þetta HUD er þegar á ShadowXt sniði. Notaðu venjulega Flytja inn hnappinn.</string>
     <string name="cryo_hud_import_scheme">Flytja inn %1$s HUD</string>
     <string name="cryo_hud_list_fcl">FCL HUD</string>
     <string name="cryo_hud_list_pojarush">PojaRush HUD</string>
@@ -2967,7 +2967,7 @@
     <string name="cryo_hud_scheme_title">HUD kerfi</string>
     <string name="cryo_hud_template">Byrja með</string>
     <string name="cryo_hud_template_empty">Tómt</string>
-    <string name="cryo_hud_template_starter">Cryogenic grunnur</string>
+    <string name="cryo_hud_template_starter">ShadowXt grunnur</string>
     <string name="hude_act_hide_hud">Fela HUD</string>
     <string name="hude_act_keyboard">Lyklaborð</string>
     <string name="hude_act_menu">Valmynd</string>
@@ -3122,7 +3122,7 @@
     <string name="hude_move_bar">Færa</string>
     <string name="hude_show_bar">Sýna stiku</string>
     <string name="cryo_hud_import_sub">Skrá .json eða .zip (með myndum)</string>
-    <string name="cryo_hud_convert_sub">Umbreytt sjálfkrafa í Cryogenic snið</string>
+    <string name="cryo_hud_convert_sub">Umbreytt sjálfkrafa í ShadowXt snið</string>
     <string name="cryo_cf_key_title">API-lykill CurseForge</string>
     <string name="cryo_cf_key_summary">Með eigin lykli hleðst CurseForge síðan beint frá CurseForge (hratt, nýjar niðurhalstölur) og hvert niðurhal telst höfundinum. Án lykils er hægari spegill notaður.</string>
     <string name="cryo_cf_key_testing">Prófa lykil…</string>

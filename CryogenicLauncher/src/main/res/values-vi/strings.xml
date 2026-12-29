@@ -730,7 +730,7 @@
     <string name="versions_config_microphone_check_summary">Kiểm tra mic có hoạt động không, để dùng mod như Simple Voice Chat.</string>
     <string name="versions_export">Xuất gói mod</string>
     <string name="versions_export_type_mcbbs">Gói mod MCBBS</string>
-    <string name="versions_export_type_mcbbs_summary">Có thể nhập bằng Cryogenic, HMCL và các launcher khác</string>
+    <string name="versions_export_type_mcbbs_summary">Có thể nhập bằng ShadowXt, HMCL và các launcher khác</string>
     <string name="versions_export_type_modrinth">Gói mod Modrinth</string>
     <string name="versions_export_type_summary_common">Có thể nhập bởi các launcher bên thứ ba phổ biến</string>
     <string name="versions_export_type_curseforge">Gói mod CurseForge</string>
@@ -1573,24 +1573,24 @@
     <string name="cryo_gradient_custom_title">Dải màu tùy chỉnh</string>
     <string name="cryo_gradient_custom_summary">Chọn tối đa 5 màu cho dải màu của launcher. Chạm vào màu để sửa; ▼ mở bảng màu.</string>
     <string name="cryo_gradient_presets">DẢI MÀU CÓ SẴN</string>
-    <string name="cryo_discord_app_id_summary">Tùy chọn. Mặc định Launcher dùng ứng dụng Discord chính thức của Cryogenic Launcher. Chỉ dán Application ID khác nếu bạn muốn dùng ứng dụng của riêng mình.</string>
+    <string name="cryo_discord_app_id_summary">Tùy chọn. Mặc định Launcher dùng ứng dụng Discord chính thức của ShadowXt. Chỉ dán Application ID khác nếu bạn muốn dùng ứng dụng của riêng mình.</string>
     <string name="cryo_web_home">Trang chủ</string>
     <string name="cryo_web_downloads">Tải xuống</string>
-    <string name="cryo_web_arrows">Gói Mũi Tên Cryogenic</string>
-    <string name="cryo_web_wallpapers">Cài đặt sẵn CryogenicLauncher</string>
-    <string name="cryo_web_launchers">Cryogenic và khác</string>
+    <string name="cryo_web_arrows">Gói Mũi Tên ShadowXt</string>
+    <string name="cryo_web_wallpapers">Cài đặt sẵn ShadowXtLauncher</string>
+    <string name="cryo_web_launchers">ShadowXt và khác</string>
     <string name="cryo_web_projects">Khác</string>
     <string name="cryo_web_discord">Discord</string>
     <string name="cryo_web_social">Mạng xã hội</string>
     <string name="cryo_web_downloads_panel">TẢI XUỐNG // HÀNG ĐỢI</string>
     <string name="cryo_web_download_failed">Thất bại</string>
-    <string name="cryo_web_download_done">Hoàn tất · Download/Cryogenic</string>
+    <string name="cryo_web_download_done">Hoàn tất · Download/ShadowXt</string>
     <string name="cryo_wardrobe_freeze">Dừng</string>
     <string name="cryo_wardrobe_animate">Chuyển động</string>
     <string name="cryo_credit_elyby">Đăng nhập tài khoản Ely.by qua máy chủ xác thực chính thức (authlib-injector)</string>
     <string name="cryo_update_kicker">HỆ THỐNG // CẬP NHẬT</string>
     <string name="cryo_update_title">Cập nhật Launcher</string>
-    <string name="cryo_update_summary">Launcher kiểm tra các bản phát hành của Cryogenic Launcher trên GitHub và báo khi có phiên bản mới.</string>
+    <string name="cryo_update_summary">Launcher kiểm tra các bản phát hành của ShadowXt trên GitHub và báo khi có phiên bản mới.</string>
     <string name="cryo_update_auto">Tự động kiểm tra khi mở Launcher</string>
     <string name="cryo_update_check">Kiểm tra cập nhật</string>
     <string name="cryo_update_releases">Xem bản phát hành trên GitHub</string>
@@ -1730,7 +1730,7 @@
     <string name="cryo_shortcut_favorites">Yêu thích</string>
     <string name="cryo_hero_wallpaper_title">Hình nền bảng chính</string>
     <string name="cryo_hero_wallpaper_summary">Ảnh, GIF hoặc video chỉ cho bảng này. Video luôn tắt tiếng, và độ mờ ở đây tách biệt với độ mờ hình nền Launcher.</string>
-    <string name="cryo_hero_wallpaper_state_default">Đang dùng ảnh mặc định của Cryogenic</string>
+    <string name="cryo_hero_wallpaper_state_default">Đang dùng ảnh mặc định của ShadowXt</string>
     <string name="cryo_hero_wallpaper_state_video">Hình nền hiện tại: video (tắt tiếng)</string>
     <string name="cryo_hero_wallpaper_restore">Dùng mặc định</string>
     <string name="cryo_hero_wallpaper_opacity">Độ mờ hình nền</string>
@@ -1738,10 +1738,10 @@
     <string name="cryo_discord_summary">Hiển thị trên hồ sơ Discord khi bạn đang ở Launcher hoặc đang chơi, kèm phiên bản và loader. Dùng ứng dụng Discord đã cài trên điện thoại này, không cần đăng nhập hay mật khẩu.</string>
     <string name="cryo_discord_not_installed">Không tìm thấy ứng dụng Discord trên điện thoại này. Hãy cài Discord để hiển thị hoạt động.</string>
     <string name="cryo_discord_app_id_title">ID ứng dụng Discord (tùy chọn)</string>
-    <string name="cryo_discord_in_launcher">Đang ở Cryogenic Launcher</string>
+    <string name="cryo_discord_in_launcher">Đang ở ShadowXt</string>
     <string name="cryo_discord_state_menu">Đang chọn trò chơi</string>
     <string name="cryo_discord_playing_details">Đang chơi Minecraft %1$s</string>
-    <string name="cryo_discord_playing_state">%1$s · %2$s · qua Cryogenic Launcher</string>
+    <string name="cryo_discord_playing_state">%1$s · %2$s · qua ShadowXt</string>
     <string name="cryo_discord_state_server">Trên máy chủ: %1$s</string>
     <string name="cryo_discord_state_singleplayer">Chơi đơn</string>
     <string name="cryo_discord_server_lan">Máy chủ LAN</string>
@@ -1808,7 +1808,7 @@
     <string name="cryo_tiktok_partners">TikTok của đối tác cộng đồng:</string>
     <string name="cryo_tiktok_open">Mở hồ sơ</string>
     <string name="cryo_mouse_get_setas">Tải con trỏ của RussoViller</string>
-    <string name="cryo_web_downloading">Đang tải %1$s vào Download/Cryogenic</string>
+    <string name="cryo_web_downloading">Đang tải %1$s vào Download/ShadowXt</string>
     <string name="cryo_home_welcome">Chào mừng trở lại</string>
     <string name="cryo_home_guest">Lữ khách băng giá</string>
     <string name="cryo_home_play">CHƠI</string>
@@ -1951,8 +1951,8 @@
     <string name="cryo_ysm_folder_items">%s mục</string>
     <string name="cryo_mouse_studio_title">Kiểu chuột ảo</string>
     <string name="cryo_mouse_studio_summary">Đổi từng loại con trỏ của chuột ảo với hướng dẫn từng bước và ví dụ động.</string>
-    <string name="cryo_nick_title">Biểu tượng Cryogenic cạnh tên</string>
-    <string name="cryo_nick_summary">Hiện biểu tượng của launcher cạnh tên của những ai chơi bằng Cryogenic: trắng = điện thoại, xanh = PC</string>
+    <string name="cryo_nick_title">Biểu tượng ShadowXt cạnh tên</string>
+    <string name="cryo_nick_summary">Hiện biểu tượng của launcher cạnh tên của những ai chơi bằng ShadowXt: trắng = điện thoại, xanh = PC</string>
     <string name="cryo_nick_own">Xem tên của tôi</string>
     <string name="cryo_nick_own_summary">Hiện tên của bạn ở góc nhìn thứ ba. Cả hai có hiệu lực từ lần mở trò chơi tiếp theo.</string>
     <string name="terracotta_device_pc">PC</string>
@@ -2125,7 +2125,7 @@
     <string name="cryo_presets_importing">Đang nhập…</string>
     <string name="cryo_presets_exported">Đã xuất cài đặt sẵn thành tệp .cryo!</string>
     <string name="cryo_presets_imported">Đã nhập cài đặt sẵn! Chạm Áp dụng để dùng.</string>
-    <string name="cryo_presets_import_invalid">Tệp này không phải cài đặt sẵn của Cryogenic (.cryo).</string>
+    <string name="cryo_presets_import_invalid">Tệp này không phải cài đặt sẵn của ShadowXt (.cryo).</string>
     <string name="cryo_nav_donate">Ủng hộ</string>
     <string name="cryo_donate_title">Ủng hộ Cryogenic</string>
     <string name="cryo_donate_summary">Khoản ủng hộ của bạn giúp Cryogenic Launcher luôn miễn phí và ngày càng tốt hơn. Cảm ơn! ❤</string>
@@ -2619,7 +2619,7 @@
     <string name="cryo_gamepad_test_hint">Nhấn các nút và di chuyển cần: mọi thứ Android nhận từ tay cầm hiện ở đây</string>
     <string name="cryo_gamepad_test_pressed">Đang nhấn: %1$s</string>
     <string name="cryo_gamepad_test_last">Tín hiệu cuối: %1$s</string>
-    <string name="cryo_is_permission">Đây là bản IS của Cryogenic Launcher: tệp game (phiên bản, mod, thế giới, gói tài nguyên) được lưu trong thư mục CryogenicLauncher ở bộ nhớ trong. Hãy cho phép truy cập mọi tệp để launcher dùng thư mục đó. Nếu không, tệp sẽ ở thư mục của ứng dụng (Android/data).</string>
+    <string name="cryo_is_permission">Đây là bản IS của ShadowXt: tệp game (phiên bản, mod, thế giới, gói tài nguyên) được lưu trong thư mục ShadowXtLauncher ở bộ nhớ trong. Hãy cho phép truy cập mọi tệp để launcher dùng thư mục đó. Nếu không, tệp sẽ ở thư mục của ứng dụng (Android/data).</string>
     <string name="cryo_chunks_tool_shapes">Hình</string>
     <string name="cryo_chunks_shape_rect">Vuông</string>
     <string name="cryo_chunks_shape_circle">Tròn</string>
@@ -2847,7 +2847,7 @@
     <string name="cryo_configs_import">Nhập cài đặt (.cryoconf)</string>
     <string name="cryo_configs_imported">Đã nhập cài đặt! Nhấn Áp dụng cài đặt để sử dụng.</string>
     <string name="cryo_configs_import_wrong">Chỉ có thể nhập tệp .cryoconf ở đây.</string>
-    <string name="cryo_configs_import_invalid">Tệp này không phải là cài đặt Cryogenic hợp lệ.</string>
+    <string name="cryo_configs_import_invalid">Tệp này không phải là cài đặt ShadowXt hợp lệ.</string>
     <string name="cryo_configs_saved">Đã lưu cài đặt!</string>
     <string name="cryo_configs_delete_confirm">Xóa cài đặt \"%1$s\"? Không thể hoàn tác.</string>
     <string name="cryo_configs_note">Cài đặt đã lưu vẫn nằm trong launcher. Hãy xuất ra để mang sang điện thoại khác hoặc giữ bản sao lưu.</string>
@@ -2953,7 +2953,7 @@
     <string name="cryo_hud_edit_in">Sửa (%1$s)</string>
     <string name="cryo_hud_import_denied">Từ chối nhập</string>
     <string name="cryo_hud_import_mismatch">HUD này thuộc hệ thống %1$s, không hoạt động trong hệ thống %2$s.</string>
-    <string name="cryo_hud_import_not_pojav">HUD này đã ở định dạng Cryogenic. Hãy dùng nút Nhập thông thường.</string>
+    <string name="cryo_hud_import_not_pojav">HUD này đã ở định dạng ShadowXt. Hãy dùng nút Nhập thông thường.</string>
     <string name="cryo_hud_import_scheme">Nhập HUD %1$s</string>
     <string name="cryo_hud_list_fcl">HUD FCL</string>
     <string name="cryo_hud_list_pojarush">HUD PojaRush</string>
@@ -2966,7 +2966,7 @@
     <string name="cryo_hud_scheme_title">Hệ thống HUD</string>
     <string name="cryo_hud_template">Bắt đầu từ</string>
     <string name="cryo_hud_template_empty">Trống</string>
-    <string name="cryo_hud_template_starter">Mẫu Cryogenic</string>
+    <string name="cryo_hud_template_starter">Mẫu ShadowXt</string>
     <string name="hude_act_hide_hud">Ẩn HUD</string>
     <string name="hude_act_keyboard">Bàn phím</string>
     <string name="hude_act_menu">Menu</string>
@@ -3121,7 +3121,7 @@
     <string name="hude_move_bar">Di chuyển</string>
     <string name="hude_show_bar">Hiện thanh công cụ</string>
     <string name="cryo_hud_import_sub">Tệp .json hoặc .zip (kèm hình ảnh)</string>
-    <string name="cryo_hud_convert_sub">Tự động chuyển sang định dạng Cryogenic</string>
+    <string name="cryo_hud_convert_sub">Tự động chuyển sang định dạng ShadowXt</string>
     <string name="cryo_cf_key_title">Khóa API CurseForge</string>
     <string name="cryo_cf_key_summary">Với khóa riêng, trang CurseForge tải trực tiếp từ CurseForge (nhanh, số lượt tải mới nhất) và mỗi lượt tải đều được tính cho tác giả. Không có khóa sẽ dùng máy nhân bản chậm hơn.</string>
     <string name="cryo_cf_key_testing">Đang kiểm tra khóa…</string>

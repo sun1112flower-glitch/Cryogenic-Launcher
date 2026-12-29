@@ -642,7 +642,7 @@ private fun ThemeHomePreview(
             ) {
                 Column(verticalArrangement = Arrangement.spacedBy(3.dp)) {
                     Text(
-                        text = "Cryogenic",
+                        text = "ShadowXt",
                         style = MaterialTheme.typography.labelLarge.copy(
                             fontWeight = FontWeight.Black,
                             brush = Brush.horizontalGradient(listOf(Color.White, spec.ice)),
