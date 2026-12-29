@@ -108,7 +108,7 @@ android {
         //.tar.xz já é compactado: guardado sem compressão no APK, o Android lê os bytes direto
         //(sem descompactar o deflate do APK em tempo real ao extrair o Java)
         noCompress.add("xz")
-        localeFilters += listOf("en", "pt", "pt-rBR", "es", "ru", "ja", "vi", "zh-rCN", "zh-rTW", "tr", "in", "th", "de", "fr", "it", "nl", "pl", "sv", "nb", "fi", "is", "ko", "ar", "hi")
+        localeFilters += listOf("en", "pt", "pt-rBR", "es", "ru", "ja", "vi", "zh-rCN", "zh-rTW", "tr", "in", "th", "de", "fr", "it", "nl", "pl", "sv", "nb", "fi", "is", "ko", "ar", "hi", "mn")
     }
 
     lint {

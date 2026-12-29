@@ -33,6 +33,7 @@ enum class AppLanguage(
     SPANISH("es", R.string.language_spanish),
     RUSSIAN("ru", R.string.language_russian),
     JAPANESE("ja", R.string.language_japanese),
+    MONGOLIAN("mn", R.string.language_mongolian),
     VIETNAMESE("vi", R.string.language_vietnamese),
     SIMPLIFIED_CHINESE("zh-CN", R.string.language_simplified_chinese),
     TRADITIONAL_CHINESE("zh-TW", R.string.language_traditional_chinese),
