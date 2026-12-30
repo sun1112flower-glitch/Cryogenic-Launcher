@@ -453,7 +453,7 @@ object AllSettings : SettingsRegistry() {
     /**
      * 启动器语言
      */
-    val launcherLanguage = enumSetting("cryoLauncherLanguage", AppLanguage.FOLLOW_SYSTEM)
+    val launcherLanguage = enumSetting("cryoLauncherLanguage", AppLanguage.MONGOLIAN)
 
 
     /**

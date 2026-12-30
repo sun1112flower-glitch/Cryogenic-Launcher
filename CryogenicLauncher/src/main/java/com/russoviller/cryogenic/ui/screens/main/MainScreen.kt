@@ -430,6 +430,16 @@ fun MainScreen(
                     }
                 )
             }
+            val shadowContext = androidx.compose.ui.platform.LocalContext.current
+            val turboOn = com.russoviller.cryogenic.turbo.ShadowTurbo.isOn()
+            val openLink: (String) -> Boolean = { link ->
+                runCatching {
+                    shadowContext.startActivity(
+                        android.content.Intent(android.content.Intent.ACTION_VIEW, android.net.Uri.parse(link))
+                            .addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK)
+                    )
+                }.isSuccess
+            }
             val sidebarBlock: @Composable () -> Unit = {
                 AnimatedVisibility(
                     modifier = Modifier.zIndex(if (sidebarDragging || sidebarFloating) 10f else 0f),
@@ -552,6 +562,18 @@ fun MainScreen(
                             )
                         ),
                         bottomEntries = listOf(
+                            CryoNavEntry(
+                                icon = painterResource(R.drawable.ic_cryo_power),
+                                label = if (turboOn) "TURBO: ON" else "TURBO: OFF",
+                                selected = false,
+                                onClick = { com.russoviller.cryogenic.turbo.ShadowTurbo.toggle(shadowContext) }
+                            ),
+                            CryoNavEntry(
+                                icon = painterResource(R.drawable.ic_cryo_library_music),
+                                label = "Spotify",
+                                selected = false,
+                                onClick = { if (!openLink("spotify:")) openLink("https://open.spotify.com") }
+                            ),
                             CryoNavEntry(
                                 icon = painterResource(R.drawable.ic_public),
                                 label = stringResource(R.string.cryo_nav_webpage),
