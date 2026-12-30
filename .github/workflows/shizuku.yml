@@ -1,0 +1,166 @@
+name: Shizuku
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+jobs:
+  shizuku:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          pip install pillow==11.3.0
+          python3 - <<'PY'
+          import pathlib
+          from PIL import Image, ImageDraw
+          A = pathlib.Path('CryogenicLauncher'); R = A/'src/main'; J = R/'java/com/russoviller/cryogenic'
+          def edit(p, old, new, mark):
+              s = p.read_text(encoding='utf-8')
+              if mark in s: return
+              assert s.count(old) == 1, f'{old!r} in {p}'
+              p.write_text(s.replace(old, new), encoding='utf-8')
+
+          edit(A/'build.gradle.kts', '    implementation(libs.material)\n',
+               '    implementation("dev.rikka.shizuku:api:13.1.5")\n    implementation("dev.rikka.shizuku:provider:13.1.5")\n    implementation(libs.material)\n', 'dev.rikka.shizuku')
+          edit(R/'AndroidManifest.xml', '    </application>', '''        <provider
+                      android:name="rikka.shizuku.ShizukuProvider"
+                      android:authorities="${applicationId}.shizuku"
+                      android:enabled="true"
+                      android:exported="true"
+                      android:multiprocess="false"
+                      android:permission="android.permission.INTERACT_ACROSS_USERS_FULL" />
+              </application>''', 'ShizukuProvider')
+          edit(R/'AndroidManifest.xml', '    <application', '    <uses-permission android:name="moe.shizuku.manager.permission.API_V23" />\n\n    <application', 'API_V23')
+
+          (J/'turbo').mkdir(exist_ok=True)
+          (J/'turbo/ShadowTurbo.kt').write_text('''package com.russoviller.cryogenic.turbo
+
+          import android.content.Context
+          import android.content.pm.PackageManager
+          import android.os.Handler
+          import android.os.Looper
+          import android.widget.Toast
+          import com.russoviller.cryogenic.game.cpu.CpuAffinityMode
+          import com.russoviller.cryogenic.setting.AllSettings
+          import rikka.shizuku.Shizuku
+
+          object ShadowTurbo {
+              private const val CODE = 7301
+
+              fun isOn(): Boolean = AllSettings.cpuAffinityMode.state == CpuAffinityMode.MAX
+
+              fun toggle(context: Context) {
+                  val on = !isOn()
+                  AllSettings.cpuAffinityMode.save(if (on) CpuAffinityMode.MAX else CpuAffinityMode.OFF)
+                  AllSettings.resolutionRatio.save(if (on) 70 else 100)
+                  val app = context.applicationContext
+                  val title = if (on) "TURBO аслаа" else "TURBO унтарлаа"
+                  runCatching {
+                      if (!Shizuku.pingBinder()) {
+                          toast(app, "$title. Shizuku ажиллаагүй байна")
+                      } else if (Shizuku.checkSelfPermission() == PackageManager.PERMISSION_GRANTED) {
+                          gameMode(app, on, title)
+                      } else {
+                          val listener = object : Shizuku.OnRequestPermissionResultListener {
+                              override fun onRequestPermissionResult(requestCode: Int, grantResult: Int) {
+                                  if (requestCode != CODE) return
+                                  Shizuku.removeRequestPermissionResultListener(this)
+                                  if (grantResult == PackageManager.PERMISSION_GRANTED) gameMode(app, on, title)
+                                  else toast(app, "$title. Shizuku зөвшөөрөл өгөөгүй")
+                              }
+                          }
+                          Shizuku.addRequestPermissionResultListener(listener)
+                          Shizuku.requestPermission(CODE)
+                      }
+                  }.onFailure { toast(app, "$title. Shizuku алдаа: ${it.message}") }
+              }
+
+              private fun gameMode(context: Context, on: Boolean, title: String) {
+                  Thread {
+                      val message = runCatching {
+                          val method = Shizuku::class.java.getDeclaredMethod(
+                              "newProcess", Array<String>::class.java, Array<String>::class.java, String::class.java
+                          )
+                          method.isAccessible = true
+                          val mode = if (on) "performance" else "standard"
+                          val command = arrayOf("cmd", "game", "mode", mode, context.packageName)
+                          val process = method.invoke(null, command, null, null) as Process
+                          val error = process.errorStream.bufferedReader().readText().trim()
+                          if (process.waitFor() == 0 && error.isEmpty()) "$title (Game Mode: $mode)"
+                          else "$title. Game Mode: $error"
+                      }.getOrElse { "$title. Shizuku алдаа: ${it.message}" }
+                      toast(context, message)
+                  }.start()
+              }
+
+              private fun toast(context: Context, text: String) {
+                  Handler(Looper.getMainLooper()).post { Toast.makeText(context, text, Toast.LENGTH_LONG).show() }
+              }
+          }
+          ''', encoding='utf-8')
+
+          M = J/'ui/screens/main/MainScreen.kt'
+          edit(M, 'val sidebarBlock: @Composable () -> Unit = {', '''val shadowContext = androidx.compose.ui.platform.LocalContext.current
+                      val turboOn = com.russoviller.cryogenic.turbo.ShadowTurbo.isOn()
+                      val openLink: (String) -> Boolean = { link ->
+                          runCatching {
+                              shadowContext.startActivity(
+                                  android.content.Intent(android.content.Intent.ACTION_VIEW, android.net.Uri.parse(link))
+                                      .addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK)
+                              )
+                          }.isSuccess
+                      }
+                      val sidebarBlock: @Composable () -> Unit = {''', 'val turboOn')
+          edit(M, 'bottomEntries = listOf(\n', '''bottomEntries = listOf(
+                                      CryoNavEntry(
+                                          icon = painterResource(R.drawable.ic_cryo_power),
+                                          label = if (turboOn) "TURBO: ON" else "TURBO: OFF",
+                                          selected = false,
+                                          onClick = { com.russoviller.cryogenic.turbo.ShadowTurbo.toggle(shadowContext) }
+                                      ),
+                                      CryoNavEntry(
+                                          icon = painterResource(R.drawable.ic_cryo_library_music),
+                                          label = "Spotify",
+                                          selected = false,
+                                          onClick = { if (!openLink("spotify:")) openLink("https://open.spotify.com") }
+                                      ),
+          ''', 'ShadowTurbo.toggle')
+          edit(J/'setting/AllSettings.kt', 'enumSetting("cryoLauncherLanguage", AppLanguage.FOLLOW_SYSTEM)', 'enumSetting("cryoLauncherLanguage", AppLanguage.MONGOLIAN)', 'AppLanguage.MONGOLIAN')
+
+          (R/'res/drawable/ic_cryo_snowflake.xml').write_text('''<?xml version="1.0" encoding="utf-8"?>
+          <vector xmlns:android="http://schemas.android.com/apk/res/android"
+              android:width="24dp"
+              android:height="24dp"
+              android:viewportWidth="24"
+              android:viewportHeight="24">
+              <path
+                  android:fillColor="#00000000"
+                  android:strokeColor="@android:color/white"
+                  android:strokeWidth="3"
+                  android:strokeLineCap="round"
+                  android:pathData="M6,6L18,18M18,6L6,18" />
+          </vector>
+          ''', encoding='utf-8')
+
+          m = Image.new('L', (512, 512), 0); d = ImageDraw.Draw(m)
+          for a, b in [((110, 110), (402, 402)), ((402, 110), (110, 402))]:
+              d.line([a, b], fill=255, width=96)
+              for x, y in (a, b): d.ellipse([x-48, y-48, x+48, y+48], fill=255)
+          g = Image.linear_gradient('L').resize((512, 512))
+          x = Image.composite(Image.new('RGBA', (512, 512), (236, 130, 190, 255)), Image.new('RGBA', (512, 512), (165, 150, 255, 255)), g)
+          x.putalpha(m); x = x.resize((64, 64), Image.LANCZOS)
+          x.save(R/'res/drawable-nodpi/img_cryo_brand.png')
+          sheet = Image.new('RGBA', (2048, 64), (0, 0, 0, 0))
+          for i in range(32): sheet.paste(x, (i*64, 0))
+          sheet.save(R/'res/drawable-nodpi/img_cryo_logo_frames.png')
+          print('OK')
+          PY
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add CryogenicLauncher
+          git commit -m "ShadowXt: TURBO with Shizuku, Spotify, X icons, Mongolian"
+          git push
+          gh workflow run debug_apk.yml --ref main
